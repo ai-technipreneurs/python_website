@@ -1,5 +1,11 @@
 # Python Programming for Scientific Computing and Data Science
 
+```{warning}
+**Archived site — no longer maintained (2026-12-02).**
+The course has moved to a new home: [`https://airina-labs.github.io/python-for-science/`](https://airina-labs.github.io/python-for-science/).
+This site remains online so existing links keep working, but new content and fixes land on the new site.
+```
+
 An 18-lecture initiation to Python for students in mathematics, physics, engineering, and data science — from the shell to real data pipelines. All content lives in interactive Jupyter notebooks.
 
 ```{admonition} What this course covers
