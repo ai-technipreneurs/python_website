@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -530,7 +530,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="lecture-7-functions-modules-and-packages">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="lecture-7-functions-modules-and-packages">
 <h1>Lecture 7 — Functions, Modules, and Packages<a class="headerlink" href="#lecture-7-functions-modules-and-packages" title="Link to this heading">#</a></h1>
 <p><a id="lecture-7-functions-modules-and-packages"></a></p>
 <div align="center" style="  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  border-radius: 16px;  padding: 30px 25px 20px;  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);  margin-bottom: 20px;  position: relative;  overflow: hidden;"><div style="  position: absolute; top: 0; left: 0; right: 0; bottom: 0;  background: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),              radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);  pointer-events: none;"></div><div style="position: relative; z-index: 1;"><p style="color: rgba(255,255,255,0.9); font-size: 0.85em; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 5px; font-family: 'Segoe UI', sans-serif;">Lecture 7 of 18 — Progress: 39%</p><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFD700;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><h1 style="color: #ffffff; font-size: 2.2em; margin: 15px 0 5px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); font-family: 'Segoe UI', sans-serif;">PyPro-SCiDaS</h1><p style="color: rgba(255,255,255,0.85); font-size: 1.05em; margin: 5px 0 15px; font-family: 'Segoe UI', sans-serif;">An Initiation to Programming using Python (Init2Py)</p><div style="  background: rgba(255,255,255,0.12);  backdrop-filter: blur(10px);  border: 1px solid rgba(255,255,255,0.2);  border-radius: 12px;  padding: 15px 20px;  display: inline-block;  margin: 10px 0;"><h2 style="color: #ffffff; font-size: 1.4em; margin: 0; text-shadow: 1px 1px 4px rgba(0,0,0,0.2); font-family: 'Segoe UI', sans-serif;">⚙️ Lecture 7 — Functions, Modules, and Packages</h2></div><p style="color: #ffffff; font-size: 0.8em; margin: 15px 0 0; font-family: 'Segoe UI', sans-serif;">Python Proficiency for Scientific Computing and Data Science</p><div style="background: rgba(255,255,255,0.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; padding: 12px 20px; margin: 15px auto 5px; display: inline-block; text-align: center;">
@@ -783,16 +804,16 @@ print_multiples_of_eight()
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">multiplication_table_8</span><span class="p">():</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    The purpose of this function is to display the first 20</span>
 <span class="sd">    values of the multiplication table for 8.</span>
 <span class="sd">    Input: None</span>
 <span class="sd">    Output: The multiplication table for 8</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">n</span> <span class="o">=</span> <span class="mi">1</span>
     <span class="k">while</span> <span class="n">n</span> <span class="o">&lt;=</span> <span class="mi">20</span><span class="p">:</span>
         <span class="n">v</span> <span class="o">=</span> <span class="n">n</span> <span class="o">*</span> <span class="mi">8</span>
-        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="s1">&#39;=&#39;</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="s1">'='</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
         <span class="n">n</span> <span class="o">=</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span>
 </pre></div>
 </div>
@@ -848,9 +869,9 @@ multiplication_table_8()
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">print_multiples_of_eight</span><span class="p">():</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Prints the first 20 multiples of 8.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Prints the first 20 multiples of 8."""</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">21</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;8 x </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="mi">8</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"8 x </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="mi">8</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="n">print_multiples_of_eight</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -915,7 +936,7 @@ A parameter is a variable that takes a constant value. In the previous example, 
     <span class="n">n</span> <span class="o">=</span> <span class="mi">1</span>
     <span class="k">while</span> <span class="n">n</span> <span class="o">&lt;=</span><span class="mi">20</span> <span class="p">:</span>
         <span class="n">v</span><span class="o">=</span><span class="n">n</span><span class="o">*</span><span class="n">base</span>
-        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s1">&#39;=&#39;</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">sep</span> <span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s1">'='</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">sep</span> <span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
         <span class="n">n</span> <span class="o">=</span> <span class="n">n</span> <span class="o">+</span><span class="mi">1</span>
 </pre></div>
 </div>
@@ -924,9 +945,9 @@ A parameter is a variable that takes a constant value. In the previous example, 
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tableMultiplication</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="c1"># returns the multiplication table for 2</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;============================</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"============================</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 <span class="n">tableMultiplication</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span> <span class="c1"># returns the multiplication table for 8</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;============================</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"============================</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 <span class="n">tableMultiplication</span><span class="p">(</span><span class="mi">11</span><span class="p">)</span> <span class="c1"># returns the multiplication table for 11</span>
 </pre></div>
 </div>
@@ -1006,17 +1027,17 @@ A parameter is a variable that takes a constant value. In the previous example, 
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">multiplication_table</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    The purpose of this function is to display the multiplication table for a given number `n`.</span>
 <span class="sd">    Input: n (int) - The number for which the multiplication table will be generated.</span>
 <span class="sd">    Output: The multiplication table for `n`.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Multiplication Table for </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">:&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">25</span><span class="p">)</span>
+<span class="sd">    """</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Multiplication Table for </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">25</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">21</span><span class="p">):</span>
         <span class="n">result</span> <span class="o">=</span> <span class="n">i</span> <span class="o">*</span> <span class="n">n</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">i</span><span class="si">:</span><span class="s2">2</span><span class="si">}</span><span class="s2"> x </span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">2</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">result</span><span class="si">:</span><span class="s2">3</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">25</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">i</span><span class="si">:</span><span class="s2">2</span><span class="si">}</span><span class="s2"> x </span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">2</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">result</span><span class="si">:</span><span class="s2">3</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">25</span><span class="p">)</span>
 
 <span class="c1"># Example usage:</span>
 <span class="n">multiplication_table</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span>
@@ -1082,10 +1103,10 @@ table(7, 2, 11)<br>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">table</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Displays the multiplication table of &lt;base&gt; from &lt;start&gt; to &lt;end&gt;.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Displays the multiplication table of &lt;base&gt; from &lt;start&gt; to &lt;end&gt;."""</span>
     <span class="n">n</span> <span class="o">=</span> <span class="n">start</span>
     <span class="k">while</span> <span class="n">n</span> <span class="o">&lt;=</span> <span class="n">end</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s1">&#39;=&#39;</span><span class="p">,</span> <span class="n">n</span> <span class="o">*</span> <span class="n">base</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">&quot; &quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">,</span> <span class="n">base</span><span class="p">,</span> <span class="s1">'='</span><span class="p">,</span> <span class="n">n</span> <span class="o">*</span> <span class="n">base</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">" "</span><span class="p">)</span>
         <span class="n">n</span> <span class="o">+=</span> <span class="mi">1</span>
 <span class="n">table</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span>
 </pre></div>
@@ -1102,12 +1123,12 @@ table(7, 2, 11)<br>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Cool display</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">table</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="n">start</span><span class="p">,</span> <span class="n">end</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Displays the multiplication table of &lt;base&gt; from &lt;start&gt; to &lt;end&gt;.&quot;&quot;&quot;</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Multiplication Table for </span><span class="si">{</span><span class="n">base</span><span class="si">}</span><span class="s2">:&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39;Number&#39;</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}{</span><span class="s1">&#39;Result&#39;</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;-&quot;</span> <span class="o">*</span> <span class="mi">20</span><span class="p">)</span>
+<span class="w">    </span><span class="sd">"""Displays the multiplication table of &lt;base&gt; from &lt;start&gt; to &lt;end&gt;."""</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Multiplication Table for </span><span class="si">{</span><span class="n">base</span><span class="si">}</span><span class="s2">:"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="s1">'Number'</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}{</span><span class="s1">'Result'</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span> <span class="o">*</span> <span class="mi">20</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">end</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}{</span><span class="n">n</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">base</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}{</span><span class="n">n</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">base</span><span class="si">:</span><span class="s2">&lt;10</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># Example call:</span>
 <span class="n">table</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span>
@@ -1175,7 +1196,7 @@ print("Square area =", squareArea(side))
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculate the square of a number.</span>
 
 <span class="sd">    Args:</span>
@@ -1183,11 +1204,11 @@ print("Square area =", squareArea(side))
 
 <span class="sd">    Returns:</span>
 <span class="sd">    float: The square of the input number.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">return</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">squareArea</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculate the area of a square given the length of its side.</span>
 
 <span class="sd">    Args:</span>
@@ -1195,12 +1216,12 @@ print("Square area =", squareArea(side))
 
 <span class="sd">    Returns:</span>
 <span class="sd">    float: The area of the square.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">return</span> <span class="n">square</span><span class="p">(</span><span class="n">r</span><span class="p">)</span>
 
 <span class="c1"># Input for the side length and display of the area</span>
-<span class="n">side</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Side: &#39;</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Square area =&quot;</span><span class="p">,</span> <span class="n">squareArea</span><span class="p">(</span><span class="n">side</span><span class="p">))</span>
+<span class="n">side</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">'Side: '</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Square area ="</span><span class="p">,</span> <span class="n">squareArea</span><span class="p">(</span><span class="n">side</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -1251,7 +1272,7 @@ print("Sphere with surface {:g} and volume {:g}".format(s, v))
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">PI</span> <span class="o">=</span> <span class="mf">3.14</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">surfaceVolumeSphere</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Calculate the surface area and volume of a sphere.</span>
 
 <span class="sd">    Args:</span>
@@ -1259,14 +1280,14 @@ print("Sphere with surface {:g} and volume {:g}".format(s, v))
 
 <span class="sd">    Returns:</span>
 <span class="sd">    tuple: A tuple containing the surface area and volume of the sphere.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">surf</span> <span class="o">=</span> <span class="mf">4.0</span> <span class="o">*</span> <span class="n">PI</span> <span class="o">*</span> <span class="n">r</span><span class="o">**</span><span class="mi">2</span>
     <span class="n">vol</span> <span class="o">=</span> <span class="n">surf</span> <span class="o">*</span> <span class="n">r</span> <span class="o">/</span> <span class="mi">3</span>
     <span class="k">return</span> <span class="n">surf</span><span class="p">,</span> <span class="n">vol</span>
 
-<span class="n">radius</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Radius: &#39;</span><span class="p">))</span>
+<span class="n">radius</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">'Radius: '</span><span class="p">))</span>
 <span class="n">s</span><span class="p">,</span> <span class="n">v</span> <span class="o">=</span> <span class="n">surfaceVolumeSphere</span><span class="p">(</span><span class="n">radius</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Sphere with surface </span><span class="si">{:g}</span><span class="s2"> and volume </span><span class="si">{:g}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">v</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sphere with surface </span><span class="si">{:g}</span><span class="s2"> and volume </span><span class="si">{:g}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">v</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -1313,11 +1334,11 @@ tabulate(myFunction, -5, 5, 10)<br>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">tabulate</span><span class="p">(</span><span class="n">function</span><span class="p">,</span> <span class="n">lowerBound</span><span class="p">,</span> <span class="n">upperBound</span><span class="p">,</span> <span class="n">numSteps</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Display the values of &lt;function&gt;. Conditions: (lowerBound &lt; upperBound) and (numSteps &gt; 0)&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Display the values of &lt;function&gt;. Conditions: (lowerBound &lt; upperBound) and (numSteps &gt; 0)"""</span>
     <span class="n">h</span><span class="p">,</span> <span class="n">x</span> <span class="o">=</span> <span class="p">(</span><span class="n">upperBound</span> <span class="o">-</span> <span class="n">lowerBound</span><span class="p">)</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">numSteps</span><span class="p">),</span> <span class="n">lowerBound</span>
     <span class="k">while</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="n">upperBound</span><span class="p">:</span>
         <span class="n">y</span> <span class="o">=</span> <span class="n">function</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;f(</span><span class="si">{:.2f}</span><span class="s2">) = </span><span class="si">{:.2f}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"f(</span><span class="si">{:.2f}</span><span class="s2">) = </span><span class="si">{:.2f}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
         <span class="n">x</span> <span class="o">+=</span> <span class="n">h</span>
 
 
@@ -1454,7 +1475,7 @@ This structure makes it easy to understand how the function behaves over a speci
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">tabulate</span><span class="p">(</span><span class="n">function</span><span class="p">,</span> <span class="n">lower_bound</span><span class="p">,</span> <span class="n">upper_bound</span><span class="p">,</span> <span class="n">num_steps</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Displays the values of &lt;function&gt; within the range from &lt;lower_bound&gt; to &lt;upper_bound&gt;.</span>
 <span class="sd">    The function is evaluated at evenly spaced points determined by &lt;num_steps&gt;.</span>
 
@@ -1467,20 +1488,20 @@ This structure makes it easy to understand how the function behaves over a speci
 <span class="sd">    Conditions:</span>
 <span class="sd">    - lower_bound &lt; upper_bound</span>
 <span class="sd">    - num_steps &gt; 0</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">step_size</span> <span class="o">=</span> <span class="p">(</span><span class="n">upper_bound</span> <span class="o">-</span> <span class="n">lower_bound</span><span class="p">)</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">num_steps</span><span class="p">)</span>
     <span class="n">x</span> <span class="o">=</span> <span class="n">lower_bound</span>
 
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Tabulation of the function from </span><span class="si">{:.2f}</span><span class="s2"> to </span><span class="si">{:.2f}</span><span class="s2"> with </span><span class="si">{}</span><span class="s2"> steps:&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">lower_bound</span><span class="p">,</span> <span class="n">upper_bound</span><span class="p">,</span> <span class="n">num_steps</span><span class="p">))</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;----------------------------------------------------------&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Tabulation of the function from </span><span class="si">{:.2f}</span><span class="s2"> to </span><span class="si">{:.2f}</span><span class="s2"> with </span><span class="si">{}</span><span class="s2"> steps:"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">lower_bound</span><span class="p">,</span> <span class="n">upper_bound</span><span class="p">,</span> <span class="n">num_steps</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"----------------------------------------------------------"</span><span class="p">)</span>
 
     <span class="k">while</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="n">upper_bound</span><span class="p">:</span>
         <span class="n">y</span> <span class="o">=</span> <span class="n">function</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;f(</span><span class="si">{:+.2f}</span><span class="s2">) = </span><span class="si">{:+.2f}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"f(</span><span class="si">{:+.2f}</span><span class="s2">) = </span><span class="si">{:+.2f}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
         <span class="n">x</span> <span class="o">+=</span> <span class="n">step_size</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">my_function</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;A sample function: f(x) = 2x^3 + x - 5&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""A sample function: f(x) = 2x^3 + x - 5"""</span>
     <span class="k">return</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">x</span><span class="o">**</span><span class="mi">3</span> <span class="o">+</span> <span class="n">x</span> <span class="o">-</span> <span class="mi">5</span>
 
 <span class="c1"># Tabulate the function my_function from -5 to 5 with 10 steps</span>
@@ -1541,18 +1562,18 @@ def greeting(name, title='Mr.'):<br>
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">greeting</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s1">&#39;Mr.&#39;</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">greeting</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s1">'Mr.'</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Displays a greeting message with the given name and an optional title.</span>
 
 <span class="sd">    Parameters:</span>
 <span class="sd">    name (str): The name of the person to greet.</span>
-<span class="sd">    title (str, optional): The title of the person (default is &#39;Monsieur&#39;).</span>
+<span class="sd">    title (str, optional): The title of the person (default is 'Monsieur').</span>
 
 <span class="sd">    Returns:</span>
 <span class="sd">    None</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello&quot;</span><span class="p">,</span> <span class="n">title</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+<span class="sd">    """</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello"</span><span class="p">,</span> <span class="n">title</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1576,7 +1597,7 @@ greeting('Smith')<br>
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span><span class="p">(</span><span class="s1">&#39;Smith&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span><span class="p">(</span><span class="s1">'Smith'</span><span class="p">)</span>
 <span class="c1"># Output: Hello Mr. Smith</span>
 </pre></div>
 </div>
@@ -1621,7 +1642,7 @@ greeting('Smith', 'Ms.')<br>
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span><span class="p">(</span><span class="s1">&#39;Smith&#39;</span><span class="p">,</span> <span class="s1">&#39;Ms.&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">greeting</span><span class="p">(</span><span class="s1">'Smith'</span><span class="p">,</span> <span class="s1">'Ms.'</span><span class="p">)</span>
 <span class="c1"># Output: Hello Ms. Smith</span>
 </pre></div>
 </div>
@@ -1683,13 +1704,13 @@ def greeting(title='Mr.', name):<br>
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s1">&#39;Mr.&#39;</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s1">'Mr.'</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span>  <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">16</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-    <span class="k">def</span><span class="w"> </span><span class="nf">salutation</span><span class="p">(</span><span class="n">titre</span><span class="o">=</span><span class="s1">&#39;Monsieur&#39;</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">salutation</span><span class="p">(</span><span class="n">titre</span><span class="o">=</span><span class="s1">'Monsieur'</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
                                      <span class="o">^</span>
 <span class="ne">SyntaxError</span>: parameter without a default follows parameter with a default
 </pre></div>
@@ -1896,13 +1917,13 @@ x(2,3)
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Pick the student with the highest average quiz score</span>
 <span class="n">students</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Alice&quot;</span><span class="p">,</span> <span class="s2">&quot;quiz&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]},</span>
-    <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Bob&quot;</span><span class="p">,</span>   <span class="s2">&quot;quiz&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">9</span><span class="p">]},</span>
-    <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Cara&quot;</span><span class="p">,</span>  <span class="s2">&quot;quiz&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">]},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Alice"</span><span class="p">,</span> <span class="s2">"quiz"</span><span class="p">:</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Bob"</span><span class="p">,</span>   <span class="s2">"quiz"</span><span class="p">:</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">9</span><span class="p">]},</span>
+    <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="s2">"Cara"</span><span class="p">,</span>  <span class="s2">"quiz"</span><span class="p">:</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">]},</span>
 <span class="p">]</span>
 
-<span class="n">top_student</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">students</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="nb">sum</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">&quot;quiz&quot;</span><span class="p">])</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">&quot;quiz&quot;</span><span class="p">]))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">top_student</span><span class="p">[</span><span class="s2">&quot;name&quot;</span><span class="p">])</span>  <span class="c1"># Cara</span>
+<span class="n">top_student</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">students</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="nb">sum</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"quiz"</span><span class="p">])</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"quiz"</span><span class="p">]))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">top_student</span><span class="p">[</span><span class="s2">"name"</span><span class="p">])</span>  <span class="c1"># Cara</span>
 </pre></div>
 </div>
 </div>
@@ -2123,7 +2144,7 @@ print(total(23, 42, 13)) # 78
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">total</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Returns the sum of the &lt;tuple&gt;.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Returns the sum of the &lt;tuple&gt;."""</span>
     <span class="n">result</span> <span class="o">=</span> <span class="mi">0</span>
     <span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">args</span><span class="p">:</span>
         <span class="n">result</span> <span class="o">+=</span> <span class="n">number</span>
@@ -2212,17 +2233,17 @@ print(unDict(**mots)) # {'d': 85, 'e': 14, 'f': 9}
 
 <span class="c1"># Examples of calls</span>
 <span class="c1">## Using named parameters:</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">unDict</span><span class="p">(</span><span class="n">a</span><span class="o">=</span><span class="mi">23</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mi">42</span><span class="p">))</span> <span class="c1"># {&#39;a&#39;: 23, &#39;b&#39;: 42}</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">unDict</span><span class="p">(</span><span class="n">a</span><span class="o">=</span><span class="mi">23</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mi">42</span><span class="p">))</span> <span class="c1"># {'a': 23, 'b': 42}</span>
 
 <span class="c1">## Providing a dictionary:</span>
-<span class="n">mots</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;d&#39;</span><span class="p">:</span> <span class="mi">85</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s1">&#39;f&#39;</span><span class="p">:</span> <span class="mi">9</span><span class="p">}</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">unDict</span><span class="p">(</span><span class="o">**</span><span class="n">mots</span><span class="p">))</span> <span class="c1"># {&#39;d&#39;: 85, &#39;e&#39;: 14, &#39;f&#39;: 9}</span>
+<span class="n">mots</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'d'</span><span class="p">:</span> <span class="mi">85</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s1">'f'</span><span class="p">:</span> <span class="mi">9</span><span class="p">}</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">unDict</span><span class="p">(</span><span class="o">**</span><span class="n">mots</span><span class="p">))</span> <span class="c1"># {'d': 85, 'e': 14, 'f': 9}</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{&#39;a&#39;: 23, &#39;b&#39;: 42}
-{&#39;d&#39;: 85, &#39;e&#39;: 14, &#39;f&#39;: 9}
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{'a': 23, 'b': 42}
+{'d': 85, 'e': 14, 'f': 9}
 </pre></div>
 </div>
 </div>
@@ -2244,11 +2265,11 @@ After creating a function (especially a relatively long and complex one), it is 
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">volumeSphere</span><span class="p">():</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot; This program calculates the volume of a sphere.</span>
+<span class="w">    </span><span class="sd">""" This program calculates the volume of a sphere.</span>
 <span class="sd">    The function is defined with a single required argument r</span>
 <span class="sd">    which represents the radius of the sphere.</span>
-<span class="sd">    It can take any positive value.&quot;&quot;&quot;</span>
-    <span class="n">r</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter the radius of the sphere: &quot;</span><span class="p">))</span>
+<span class="sd">    It can take any positive value."""</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter the radius of the sphere: "</span><span class="p">))</span>
     <span class="n">PI</span> <span class="o">=</span> <span class="mf">3.14</span>
     <span class="k">return</span> <span class="p">(</span><span class="mi">4</span> <span class="o">*</span> <span class="n">PI</span> <span class="o">*</span> <span class="n">r</span><span class="o">**</span><span class="mi">3</span><span class="p">)</span> <span class="o">/</span> <span class="mi">3</span>
 </pre></div>
@@ -2374,73 +2395,73 @@ It is often said that Python comes "batteries included" due to its standard libr
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;__doc__&#39;,
- &#39;__loader__&#39;,
- &#39;__name__&#39;,
- &#39;__package__&#39;,
- &#39;__spec__&#39;,
- &#39;acos&#39;,
- &#39;acosh&#39;,
- &#39;asin&#39;,
- &#39;asinh&#39;,
- &#39;atan&#39;,
- &#39;atan2&#39;,
- &#39;atanh&#39;,
- &#39;cbrt&#39;,
- &#39;ceil&#39;,
- &#39;comb&#39;,
- &#39;copysign&#39;,
- &#39;cos&#39;,
- &#39;cosh&#39;,
- &#39;degrees&#39;,
- &#39;dist&#39;,
- &#39;e&#39;,
- &#39;erf&#39;,
- &#39;erfc&#39;,
- &#39;exp&#39;,
- &#39;exp2&#39;,
- &#39;expm1&#39;,
- &#39;fabs&#39;,
- &#39;factorial&#39;,
- &#39;floor&#39;,
- &#39;fma&#39;,
- &#39;fmod&#39;,
- &#39;frexp&#39;,
- &#39;fsum&#39;,
- &#39;gamma&#39;,
- &#39;gcd&#39;,
- &#39;hypot&#39;,
- &#39;inf&#39;,
- &#39;isclose&#39;,
- &#39;isfinite&#39;,
- &#39;isinf&#39;,
- &#39;isnan&#39;,
- &#39;isqrt&#39;,
- &#39;lcm&#39;,
- &#39;ldexp&#39;,
- &#39;lgamma&#39;,
- &#39;log&#39;,
- &#39;log10&#39;,
- &#39;log1p&#39;,
- &#39;log2&#39;,
- &#39;modf&#39;,
- &#39;nan&#39;,
- &#39;nextafter&#39;,
- &#39;perm&#39;,
- &#39;pi&#39;,
- &#39;pow&#39;,
- &#39;prod&#39;,
- &#39;radians&#39;,
- &#39;remainder&#39;,
- &#39;sin&#39;,
- &#39;sinh&#39;,
- &#39;sqrt&#39;,
- &#39;sumprod&#39;,
- &#39;tan&#39;,
- &#39;tanh&#39;,
- &#39;tau&#39;,
- &#39;trunc&#39;,
- &#39;ulp&#39;]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['__doc__',
+ '__loader__',
+ '__name__',
+ '__package__',
+ '__spec__',
+ 'acos',
+ 'acosh',
+ 'asin',
+ 'asinh',
+ 'atan',
+ 'atan2',
+ 'atanh',
+ 'cbrt',
+ 'ceil',
+ 'comb',
+ 'copysign',
+ 'cos',
+ 'cosh',
+ 'degrees',
+ 'dist',
+ 'e',
+ 'erf',
+ 'erfc',
+ 'exp',
+ 'exp2',
+ 'expm1',
+ 'fabs',
+ 'factorial',
+ 'floor',
+ 'fma',
+ 'fmod',
+ 'frexp',
+ 'fsum',
+ 'gamma',
+ 'gcd',
+ 'hypot',
+ 'inf',
+ 'isclose',
+ 'isfinite',
+ 'isinf',
+ 'isnan',
+ 'isqrt',
+ 'lcm',
+ 'ldexp',
+ 'lgamma',
+ 'log',
+ 'log10',
+ 'log1p',
+ 'log2',
+ 'modf',
+ 'nan',
+ 'nextafter',
+ 'perm',
+ 'pi',
+ 'pow',
+ 'prod',
+ 'radians',
+ 'remainder',
+ 'sin',
+ 'sinh',
+ 'sqrt',
+ 'sumprod',
+ 'tan',
+ 'tanh',
+ 'tau',
+ 'trunc',
+ 'ulp']
 </pre></div>
 </div>
 </div>

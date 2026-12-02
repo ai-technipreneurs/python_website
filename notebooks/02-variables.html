@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -593,7 +593,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="lecture-2-variables-types-and-assignment">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="lecture-2-variables-types-and-assignment">
 <h1>Lecture 2 — Variables, Types, and Assignment<a class="headerlink" href="#lecture-2-variables-types-and-assignment" title="Link to this heading">#</a></h1>
 <p><a id="lecture-2-variables-types-and-assignment"></a></p>
 <div align="center" style="  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  border-radius: 16px;  padding: 30px 25px 20px;  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);  margin-bottom: 20px;  position: relative;  overflow: hidden;"><div style="  position: absolute; top: 0; left: 0; right: 0; bottom: 0;  background: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),              radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);  pointer-events: none;"></div><div style="position: relative; z-index: 1;"><p style="color: rgba(255,255,255,0.9); font-size: 0.85em; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 5px; font-family: 'Segoe UI', sans-serif;">Lecture 2 of 18 — Progress: 11%</p><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFD700;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><h1 style="color: #ffffff; font-size: 2.2em; margin: 15px 0 5px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); font-family: 'Segoe UI', sans-serif;">PyPro-SCiDaS</h1><p style="color: rgba(255,255,255,0.85); font-size: 1.05em; margin: 5px 0 15px; font-family: 'Segoe UI', sans-serif;">An Initiation to Programming using Python (Init2Py)</p><div style="  background: rgba(255,255,255,0.12);  backdrop-filter: blur(10px);  border: 1px solid rgba(255,255,255,0.2);  border-radius: 12px;  padding: 15px 20px;  display: inline-block;  margin: 10px 0;"><h2 style="color: #ffffff; font-size: 1.4em; margin: 0; text-shadow: 1px 1px 4px rgba(0,0,0,0.2); font-family: 'Segoe UI', sans-serif;">📦 Lecture 2 — Variables, Types, and Assignment</h2></div><p style="color: #ffffff; font-size: 0.8em; margin: 15px 0 0; font-family: 'Segoe UI', sans-serif;">Python Proficiency for Scientific Computing and Data Science</p><div style="background: rgba(255,255,255,0.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; padding: 12px 20px; margin: 15px auto 5px; display: inline-block; text-align: center;">
@@ -658,7 +679,7 @@ With a solid understanding of types, let's look at the <strong>operators</strong
 
 
 <span class="c1"># Exercise 3: Type casting chain</span>
-<span class="n">x</span> <span class="o">=</span> <span class="s2">&quot;3.14&quot;</span>
+<span class="n">x</span> <span class="o">=</span> <span class="s2">"3.14"</span>
 <span class="c1"># Your code here</span>
 
 
@@ -676,48 +697,48 @@ Click to show solution
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Exercise 1: Create 6 variables of different types</span>
 <span class="n">my_int</span> <span class="o">=</span> <span class="mi">42</span>
 <span class="n">my_float</span> <span class="o">=</span> <span class="mf">3.14</span>
-<span class="n">my_str</span> <span class="o">=</span> <span class="s2">&quot;hello&quot;</span>
+<span class="n">my_str</span> <span class="o">=</span> <span class="s2">"hello"</span>
 <span class="n">my_bool</span> <span class="o">=</span> <span class="kc">True</span>
 <span class="n">my_complex</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">3</span><span class="n">j</span>
 <span class="n">my_none</span> <span class="o">=</span> <span class="kc">None</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_int</span><span class="p">))</span>      <span class="c1"># &lt;class &#39;int&#39;&gt;</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_float</span><span class="p">))</span>    <span class="c1"># &lt;class &#39;float&#39;&gt;</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_str</span><span class="p">))</span>      <span class="c1"># &lt;class &#39;str&#39;&gt;</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_bool</span><span class="p">))</span>     <span class="c1"># &lt;class &#39;bool&#39;&gt;</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_complex</span><span class="p">))</span>  <span class="c1"># &lt;class &#39;complex&#39;&gt;</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_none</span><span class="p">))</span>     <span class="c1"># &lt;class &#39;NoneType&#39;&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_int</span><span class="p">))</span>      <span class="c1"># &lt;class 'int'&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_float</span><span class="p">))</span>    <span class="c1"># &lt;class 'float'&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_str</span><span class="p">))</span>      <span class="c1"># &lt;class 'str'&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_bool</span><span class="p">))</span>     <span class="c1"># &lt;class 'bool'&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_complex</span><span class="p">))</span>  <span class="c1"># &lt;class 'complex'&gt;</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">my_none</span><span class="p">))</span>     <span class="c1"># &lt;class 'NoneType'&gt;</span>
 
 
 <span class="c1"># Exercise 2: Swap a and b</span>
 <span class="n">a</span> <span class="o">=</span> <span class="mi">10</span>
 <span class="n">b</span> <span class="o">=</span> <span class="mi">20</span>
 <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;a = </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">, b = </span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>  <span class="c1"># a = 20, b = 10</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"a = </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">, b = </span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>  <span class="c1"># a = 20, b = 10</span>
 
 
 <span class="c1"># Exercise 3: Type casting chain</span>
-<span class="n">x</span> <span class="o">=</span> <span class="s2">&quot;3.14&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;String: </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">=</span> <span class="s2">"3.14"</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"String: </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="n">x_float</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Float:  </span><span class="si">{</span><span class="n">x_float</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_float</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Float:  </span><span class="si">{</span><span class="n">x_float</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_float</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="n">x_int</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">x_float</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Int:    </span><span class="si">{</span><span class="n">x_int</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_int</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Int:    </span><span class="si">{</span><span class="n">x_int</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_int</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="n">x_str</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">x_int</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;String: </span><span class="si">{</span><span class="n">x_str</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_str</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"String: </span><span class="si">{</span><span class="n">x_str</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x_str</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 
 <span class="c1"># Exercise 4: User calculator</span>
-<span class="n">num1</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter first number: &quot;</span><span class="p">))</span>
-<span class="n">num2</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter second number: &quot;</span><span class="p">))</span>
+<span class="n">num1</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter first number: "</span><span class="p">))</span>
+<span class="n">num2</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter second number: "</span><span class="p">))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Sum:        </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Difference: </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Product:    </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Quotient:   </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Sum:        </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Difference: </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Product:    </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Quotient:   </span><span class="si">{</span><span class="n">num1</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">num2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -910,7 +931,7 @@ font-family:'Segoe UI', sans-serif;
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">y</span> <span class="o">=</span> <span class="mf">4.8134</span>  <span class="c1"># Defines a variable named y and assigns it the value 4.8134</span>
-<span class="n">salutation</span> <span class="o">=</span> <span class="s2">&quot;How are you?&quot;</span>  <span class="c1"># Defines a variable named salutation and assigns it the value &quot;How are you?&quot;</span>
+<span class="n">salutation</span> <span class="o">=</span> <span class="s2">"How are you?"</span>  <span class="c1"># Defines a variable named salutation and assigns it the value "How are you?"</span>
 <span class="n">x</span> <span class="o">=</span> <span class="mi">56</span>
 </pre></div>
 </div>
@@ -1076,7 +1097,7 @@ How are you?
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">y</span> <span class="o">=</span> <span class="mi">7</span>  <span class="c1"># x and y are both assigned the value 7 simultaneously.</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=======================&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"======================="</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1281,7 +1302,7 @@ How are you?
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span>  <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">4</span><span class="p">],</span> <span class="n">line</span> <span class="mi">2</span>
 <span class="g g-Whitespace">    </span><span class="mi">128</span> <span class="o">=</span> <span class="n">a</span>
     <span class="o">^</span>
-<span class="ne">SyntaxError</span>: cannot assign to literal here. Maybe you meant &#39;==&#39; instead of &#39;=&#39;?
+<span class="ne">SyntaxError</span>: cannot assign to literal here. Maybe you meant '==' instead of '='?
 </pre></div>
 </div>
 </div>
@@ -1375,8 +1396,8 @@ How are you?
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">keyword</span><span class="o">.</span><span class="n">iskeyword</span><span class="p">(</span><span class="s1">&#39;if&#39;</span><span class="p">))</span>  <span class="c1"># Returns True</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">keyword</span><span class="o">.</span><span class="n">iskeyword</span><span class="p">(</span><span class="s1">&#39;my_var&#39;</span><span class="p">))</span>  <span class="c1"># Returns False</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">keyword</span><span class="o">.</span><span class="n">iskeyword</span><span class="p">(</span><span class="s1">'if'</span><span class="p">))</span>  <span class="c1"># Returns True</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">keyword</span><span class="o">.</span><span class="n">iskeyword</span><span class="p">(</span><span class="s1">'my_var'</span><span class="p">))</span>  <span class="c1"># Returns False</span>
 </pre></div>
 </div>
 </div>
@@ -1625,7 +1646,7 @@ How are you?
 <span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">del</span> <span class="n">x</span>   <span class="c1"># Delete the variable x</span>
 <span class="ne">----&gt; </span><span class="mi">5</span> <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 
-<span class="ne">NameError</span>: name &#39;x&#39; is not defined
+<span class="ne">NameError</span>: name 'x' is not defined
 </pre></div>
 </div>
 </div>
@@ -1794,18 +1815,18 @@ The basic types include:
 <h2>2.1. String Types (<code class="docutils literal notranslate"><span class="pre">str</span></code>)<a class="headerlink" href="#string-types-str" title="Link to this heading">#</a></h2>
 <p>Strings in Python are sequences of characters enclosed in quotes. They can be defined using single (<code class="docutils literal notranslate"><span class="pre">'</span></code>), double (<code class="docutils literal notranslate"><span class="pre">&quot;</span></code>), or triple quotes (<code class="docutils literal notranslate"><span class="pre">'''</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;&quot;&quot;</span></code>). Triple quotes allow for multi-line strings.</p>
 <p><strong>Examples:</strong></p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;Calvin&#39;</span>
-<span class="n">quote</span> <span class="o">=</span> <span class="s2">&quot;Calvin&#39;n&#39;Hobbes&quot;</span>
-<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;Two</span>
-<span class="s1">lines&#39;&#39;&#39;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">'Calvin'</span>
+<span class="n">quote</span> <span class="o">=</span> <span class="s2">"Calvin'n'Hobbes"</span>
+<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">'''Two</span>
+<span class="s1">lines'''</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;Calvin&#39;</span>
-<span class="n">quote</span> <span class="o">=</span> <span class="s2">&quot;Calvin&#39;n&#39;Hobbes&quot;</span>
-<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;Two</span>
-<span class="s1">lines&#39;&#39;&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">'Calvin'</span>
+<span class="n">quote</span> <span class="o">=</span> <span class="s2">"Calvin'n'Hobbes"</span>
+<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">'''Two</span>
+<span class="s1">lines'''</span>
 </pre></div>
 </div>
 </div>
@@ -1831,7 +1852,7 @@ The basic types include:
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Calvin&#39;n&#39;Hobbes
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Calvin'n'Hobbes
 </pre></div>
 </div>
 </div>
@@ -1865,32 +1886,32 @@ lines
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;Calvin&#39;</span>
-<span class="n">quote</span> <span class="o">=</span> <span class="s2">&quot;Calvin&#39;n&#39;Hobbes&quot;</span>
-<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;Two</span>
-<span class="s1">lines&#39;&#39;&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s1">'Calvin'</span>
+<span class="n">quote</span> <span class="o">=</span> <span class="s2">"Calvin'n'Hobbes"</span>
+<span class="n">multi_line</span> <span class="o">=</span> <span class="s1">'''Two</span>
+<span class="s1">lines'''</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">name</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">name</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">quote</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">quote</span><span class="p">),</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">quote</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">quote</span><span class="p">),</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 
 
 <span class="nb">print</span><span class="p">(</span><span class="n">multi_line</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">multi_line</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Calvin &lt;class &#39;str&#39;&gt; 
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Calvin &lt;class 'str'&gt; 
 
 ====================================
-Calvin&#39;n&#39;Hobbes &lt;class &#39;str&#39;&gt; 
+Calvin'n'Hobbes &lt;class 'str'&gt; 
 
 ====================================
 Two
-lines &lt;class &#39;str&#39;&gt;
+lines &lt;class 'str'&gt;
 ====================================
 </pre></div>
 </div>
@@ -1917,10 +1938,10 @@ Now that we understand how strings work as text data, let's explore the <strong>
 <span class="n">has_permission</span> <span class="o">=</span> <span class="kc">False</span>
 
 
-<span class="nb">print</span><span class="p">(</span><span class="n">is_active</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">is_active</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">is_active</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">is_active</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">has_permission</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">has_permission</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">has_permission</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">has_permission</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1936,7 +1957,7 @@ Now that we understand how strings work as text data, let's explore the <strong>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="s1">&#39;hi&#39;</span><span class="p">,</span> <span class="mi">4</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="s1">'hi'</span><span class="p">,</span> <span class="mi">4</span>
 </pre></div>
 </div>
 </div>
@@ -1946,8 +1967,8 @@ Now that we understand how strings work as text data, let's explore the <strong>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="mi">25</span>
 <span class="n">negative_number</span> <span class="o">=</span> <span class="o">-</span><span class="mi">42</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">age</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">age</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">age</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">age</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">negative_number</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">negative_number</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -1968,8 +1989,8 @@ Now that we understand how strings work as text data, let's explore the <strong>
 <span class="n">temperature</span> <span class="o">=</span> <span class="o">-</span><span class="mf">2.5</span>
 
 
-<span class="nb">print</span><span class="p">(</span><span class="n">pi</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">pi</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">pi</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">pi</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">temperature</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -1990,15 +2011,15 @@ Now that we understand how strings work as text data, let's explore the <strong>
 <span class="n">w</span> <span class="o">=</span> <span class="nb">complex</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">4</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">z</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">z</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">w</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1+2j) &lt;class &#39;complex&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1+2j) &lt;class 'complex'&gt;
 ====================================
-(3-4j) &lt;class &#39;complex&#39;&gt;
+(3-4j) &lt;class 'complex'&gt;
 </pre></div>
 </div>
 </div>
@@ -2015,18 +2036,18 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 <h3>2.3.0. Lists (<code class="docutils literal notranslate"><span class="pre">list</span></code>)<a class="headerlink" href="#lists-list" title="Link to this heading">#</a></h3>
 <p>A list is an ordered collection of items that can be of different types. Lists are mutable, meaning their contents can be changed after creation.</p>
 <p><strong>Examples:</strong></p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;apple&#39;</span><span class="p">,</span> <span class="s1">&#39;banana&#39;</span><span class="p">,</span> <span class="s1">&#39;cherry&#39;</span><span class="p">]</span>
-<span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;two&#39;</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]]</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'apple'</span><span class="p">,</span> <span class="s1">'banana'</span><span class="p">,</span> <span class="s1">'cherry'</span><span class="p">]</span>
+<span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s1">'two'</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]]</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;apple&#39;</span><span class="p">,</span> <span class="s1">&#39;banana&#39;</span><span class="p">,</span> <span class="s1">&#39;cherry&#39;</span><span class="p">]</span>
-<span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;two&#39;</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'apple'</span><span class="p">,</span> <span class="s1">'banana'</span><span class="p">,</span> <span class="s1">'cherry'</span><span class="p">]</span>
+<span class="n">mixed</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="s1">'two'</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]]</span>
 
 
 <span class="nb">print</span><span class="p">(</span><span class="n">fruits</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">fruits</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">mixed</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">mixed</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -2038,16 +2059,16 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 <p>A tuple is similar to a list but is immutable, meaning its contents cannot be changed after creation. Tuples are often used to store collections of related data.</p>
 <p><strong>Examples:</strong></p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">coordinates</span> <span class="o">=</span> <span class="p">(</span><span class="mf">10.5</span><span class="p">,</span> <span class="mf">20.8</span><span class="p">)</span>
-<span class="n">colors</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">,</span> <span class="s1">&#39;blue&#39;</span><span class="p">)</span>
+<span class="n">colors</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">coordinates</span> <span class="o">=</span> <span class="p">(</span><span class="mf">10.5</span><span class="p">,</span> <span class="mf">20.8</span><span class="p">)</span>
-<span class="n">colors</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="s1">&#39;green&#39;</span><span class="p">,</span> <span class="s1">&#39;blue&#39;</span><span class="p">)</span>
+<span class="n">colors</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">coordinates</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">coordinates</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">colors</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">colors</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -2058,18 +2079,18 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 <h3>2.3.2. Keyed Lists (<code class="docutils literal notranslate"><span class="pre">dict</span></code>)<a class="headerlink" href="#keyed-lists-dict" title="Link to this heading">#</a></h3>
 <p>A dictionary is a collection of key-value pairs, where each key is associated with a value. Dictionaries are mutable and allow for fast lookup of values based on their keys.</p>
 <p><strong>Examples:</strong></p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="s1">&#39;Alice&#39;</span><span class="p">,</span> <span class="s1">&#39;age&#39;</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
-<span class="n">inventory</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;apples&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;bananas&#39;</span><span class="p">:</span> <span class="mi">20</span><span class="p">}</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'name'</span><span class="p">:</span> <span class="s1">'Alice'</span><span class="p">,</span> <span class="s1">'age'</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
+<span class="n">inventory</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'apples'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'bananas'</span><span class="p">:</span> <span class="mi">20</span><span class="p">}</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="s1">&#39;Alice&#39;</span><span class="p">,</span> <span class="s1">&#39;age&#39;</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
-<span class="n">inventory</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;apples&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;bananas&#39;</span><span class="p">:</span> <span class="mi">20</span><span class="p">}</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">person</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'name'</span><span class="p">:</span> <span class="s1">'Alice'</span><span class="p">,</span> <span class="s1">'age'</span><span class="p">:</span> <span class="mi">30</span><span class="p">}</span>
+<span class="n">inventory</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'apples'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'bananas'</span><span class="p">:</span> <span class="mi">20</span><span class="p">}</span>
 
 
 <span class="nb">print</span><span class="p">(</span><span class="n">person</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">person</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">inventory</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">inventory</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -2081,16 +2102,16 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 <p>A set is an unordered collection of unique elements. Sets are useful for membership tests and eliminating duplicate entries.</p>
 <p><strong>Examples:</strong></p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">unique_numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">}</span>
-<span class="n">letters</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">}</span>
+<span class="n">letters</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'a'</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">,</span> <span class="s1">'a'</span><span class="p">}</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">unique_numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">}</span>
-<span class="n">letters</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">}</span>
+<span class="n">letters</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'a'</span><span class="p">,</span> <span class="s1">'b'</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">,</span> <span class="s1">'a'</span><span class="p">}</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">unique_numbers</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">unique_numbers</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">letters</span> <span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">letters</span> <span class="p">))</span>
 </pre></div>
 </div>
@@ -2107,7 +2128,7 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 <ul>
 <li><p><strong>No Type Declaration</strong>: You simply assign a value to a variable, and Python automatically knows what type it is.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">10</span>        <span class="c1"># x is an integer</span>
-<span class="n">x</span> <span class="o">=</span> <span class="s2">&quot;hello&quot;</span>   <span class="c1"># Now, x is a string</span>
+<span class="n">x</span> <span class="o">=</span> <span class="s2">"hello"</span>   <span class="c1"># Now, x is a string</span>
 </pre></div>
 </div>
 </li>
@@ -2139,13 +2160,13 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 </section>
 <section id="example">
 <h3>Example:<a class="headerlink" href="#example" title="Link to this heading">#</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Initially, &#39;data&#39; is an integer</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Initially, 'data' is an integer</span>
 <span class="n">data</span> <span class="o">=</span> <span class="mi">100</span>
 
-<span class="c1"># Now, &#39;data&#39; is a string</span>
-<span class="n">data</span> <span class="o">=</span> <span class="s2">&quot;Dynamic Typing&quot;</span>
+<span class="c1"># Now, 'data' is a string</span>
+<span class="n">data</span> <span class="o">=</span> <span class="s2">"Dynamic Typing"</span>
 
-<span class="c1"># And now &#39;data&#39; is a list</span>
+<span class="c1"># And now 'data' is a list</span>
 <span class="n">data</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
 
 <span class="c1"># Python handles these changes without any issues</span>
@@ -2166,7 +2187,7 @@ Beyond single values, Python provides <strong>container types</strong> that can 
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="s1">&#39;Kigali&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="s1">'Kigali'</span>
 <span class="nb">type</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -2203,7 +2224,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <span class="n">x</span> <span class="o">=</span> <span class="mi">5</span>        <span class="c1"># int</span>
 <span class="n">y</span> <span class="o">=</span> <span class="mf">3.2</span>      <span class="c1"># float</span>
 
-<span class="c1"># Python automatically converts &#39;x&#39; to a float before performing the addition</span>
+<span class="c1"># Python automatically converts 'x' to a float before performing the addition</span>
 <span class="n">result</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="n">y</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>  <span class="c1"># Output: 8.2 (float)</span>
@@ -2243,16 +2264,16 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <span class="n">x</span> <span class="o">=</span> <span class="mi">5</span>        <span class="c1"># int</span>
 <span class="n">y</span> <span class="o">=</span> <span class="mf">3.2</span>      <span class="c1"># float</span>
 
-<span class="c1"># Python automatically converts &#39;x&#39; to a float before performing the addition</span>
+<span class="c1"># Python automatically converts 'x' to a float before performing the addition</span>
 <span class="n">result</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="n">y</span>
 
 
 
 
-<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">y</span><span class="p">),</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;====================================&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">y</span><span class="p">),</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'===================================='</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">result</span><span class="p">))</span>  <span class="c1"># Output: 8.2 (float)</span>
 </pre></div>
 </div>
@@ -2296,7 +2317,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>7.9
-&lt;class &#39;float&#39;&gt;
+&lt;class 'float'&gt;
 7.9
 </pre></div>
 </div>
@@ -2323,7 +2344,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <h3>2.5.2. Common Coercion Scenarios:<a class="headerlink" href="#common-coercion-scenarios" title="Link to this heading">#</a></h3>
 <ul>
 <li><p><strong>String to Integer/Float</strong>: When you need to convert a string containing numeric characters to an integer or float.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">num_str</span> <span class="o">=</span> <span class="s2">&quot;123&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">num_str</span> <span class="o">=</span> <span class="s2">"123"</span>
 <span class="n">num_int</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">num_str</span><span class="p">)</span>   <span class="c1"># Converts to integer 123</span>
 <span class="n">num_float</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">num_str</span><span class="p">)</span>  <span class="c1"># Converts to float 123.0</span>
 </pre></div>
@@ -2331,7 +2352,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 </li>
 <li><p><strong>Integer/Float to String</strong>: When you need to concatenate a number with a string.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="mi">25</span>
-<span class="n">message</span> <span class="o">=</span> <span class="s2">&quot;I am &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; years old.&quot;</span>
+<span class="n">message</span> <span class="o">=</span> <span class="s2">"I am "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" years old."</span>
 </pre></div>
 </div>
 </li>
@@ -2362,7 +2383,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="mi">25</span>
-<span class="n">message</span> <span class="o">=</span> <span class="s2">&quot;I am &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; years old.&quot;</span>
+<span class="n">message</span> <span class="o">=</span> <span class="s2">"I am "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">age</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" years old."</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
 <span class="nb">type</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
 </pre></div>
@@ -2386,7 +2407,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <p>The <code class="docutils literal notranslate"><span class="pre">dir()</span></code> function is useful for exploring these methods and understanding what operations are available for a given variable. By calling <code class="docutils literal notranslate"><span class="pre">dir()</span></code> on a variable, you get a list of all its attributes and methods, including those inherited from its type. This can be particularly helpful for discovering how to use a variable’s methods or for debugging.</p>
 <p>Here’s how you might use <code class="docutils literal notranslate"><span class="pre">dir()</span></code>:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Example with a string variable</span>
-<span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;Hello, world!&quot;</span>
+<span class="n">text</span> <span class="o">=</span> <span class="s2">"Hello, world!"</span>
 <span class="nb">print</span><span class="p">(</span><span class="nb">dir</span><span class="p">(</span><span class="n">text</span><span class="p">))</span>
 
 <span class="c1"># Example with a list variable</span>
@@ -2398,7 +2419,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mf">2.5</span> <span class="c1"># Define a numeric variable x</span>
-<span class="n">y</span> <span class="o">=</span> <span class="s1">&#39;my text&#39;</span> <span class="c1"># Define a string variable y.</span>
+<span class="n">y</span> <span class="o">=</span> <span class="s1">'my text'</span> <span class="c1"># Define a string variable y.</span>
 </pre></div>
 </div>
 </div>
@@ -2412,7 +2433,7 @@ Since Python determines types at runtime, what happens when you mix types in an 
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;__abs__&#39;, &#39;__add__&#39;, &#39;__bool__&#39;, &#39;__ceil__&#39;, &#39;__class__&#39;, &#39;__delattr__&#39;, &#39;__dir__&#39;, &#39;__divmod__&#39;, &#39;__doc__&#39;, &#39;__eq__&#39;, &#39;__float__&#39;, &#39;__floor__&#39;, &#39;__floordiv__&#39;, &#39;__format__&#39;, &#39;__ge__&#39;, &#39;__getattribute__&#39;, &#39;__getformat__&#39;, &#39;__getnewargs__&#39;, &#39;__getstate__&#39;, &#39;__gt__&#39;, &#39;__hash__&#39;, &#39;__init__&#39;, &#39;__init_subclass__&#39;, &#39;__int__&#39;, &#39;__le__&#39;, &#39;__lt__&#39;, &#39;__mod__&#39;, &#39;__mul__&#39;, &#39;__ne__&#39;, &#39;__neg__&#39;, &#39;__new__&#39;, &#39;__pos__&#39;, &#39;__pow__&#39;, &#39;__radd__&#39;, &#39;__rdivmod__&#39;, &#39;__reduce__&#39;, &#39;__reduce_ex__&#39;, &#39;__repr__&#39;, &#39;__rfloordiv__&#39;, &#39;__rmod__&#39;, &#39;__rmul__&#39;, &#39;__round__&#39;, &#39;__rpow__&#39;, &#39;__rsub__&#39;, &#39;__rtruediv__&#39;, &#39;__setattr__&#39;, &#39;__sizeof__&#39;, &#39;__str__&#39;, &#39;__sub__&#39;, &#39;__subclasshook__&#39;, &#39;__truediv__&#39;, &#39;__trunc__&#39;, &#39;as_integer_ratio&#39;, &#39;conjugate&#39;, &#39;fromhex&#39;, &#39;hex&#39;, &#39;imag&#39;, &#39;is_integer&#39;, &#39;real&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['__abs__', '__add__', '__bool__', '__ceil__', '__class__', '__delattr__', '__dir__', '__divmod__', '__doc__', '__eq__', '__float__', '__floor__', '__floordiv__', '__format__', '__ge__', '__getattribute__', '__getformat__', '__getnewargs__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__int__', '__le__', '__lt__', '__mod__', '__mul__', '__ne__', '__neg__', '__new__', '__pos__', '__pow__', '__radd__', '__rdivmod__', '__reduce__', '__reduce_ex__', '__repr__', '__rfloordiv__', '__rmod__', '__rmul__', '__round__', '__rpow__', '__rsub__', '__rtruediv__', '__setattr__', '__sizeof__', '__str__', '__sub__', '__subclasshook__', '__truediv__', '__trunc__', 'as_integer_ratio', 'conjugate', 'fromhex', 'hex', 'imag', 'is_integer', 'real']
 </pre></div>
 </div>
 </div>
@@ -2631,9 +2652,9 @@ class float(object)
  |      Return a hexadecimal representation of a floating-point number.
  |
  |      &gt;&gt;&gt; (-0.1).hex()
- |      &#39;-0x1.999999999999ap-4&#39;
+ |      '-0x1.999999999999ap-4'
  |      &gt;&gt;&gt; 3.14159.hex()
- |      &#39;0x1.921f9f01b866ep+1&#39;
+ |      '0x1.921f9f01b866ep+1'
  |
  |  is_integer(self, /)
  |      Return True if the float is an integer.
@@ -2642,23 +2663,23 @@ class float(object)
  |  Class methods defined here:
  |
  |  __getformat__(typestr, /)
- |      You probably don&#39;t want to use this function.
+ |      You probably don't want to use this function.
  |
  |        typestr
- |          Must be &#39;double&#39; or &#39;float&#39;.
+ |          Must be 'double' or 'float'.
  |
- |      It exists mainly to be used in Python&#39;s test suite.
+ |      It exists mainly to be used in Python's test suite.
  |
- |      This function returns whichever of &#39;unknown&#39;, &#39;IEEE, big-endian&#39; or &#39;IEEE,
- |      little-endian&#39; best describes the format of floating-point numbers used by the
+ |      This function returns whichever of 'unknown', 'IEEE, big-endian' or 'IEEE,
+ |      little-endian' best describes the format of floating-point numbers used by the
  |      C type named by typestr.
  |
  |  fromhex(string, /)
  |      Create a floating-point number from a hexadecimal string.
  |
- |      &gt;&gt;&gt; float.fromhex(&#39;0x1.ffffp10&#39;)
+ |      &gt;&gt;&gt; float.fromhex('0x1.ffffp10')
  |      2047.984375
- |      &gt;&gt;&gt; float.fromhex(&#39;-0x1p-1074&#39;)
+ |      &gt;&gt;&gt; float.fromhex('-0x1p-1074')
  |      -5e-324
  |
  |  ----------------------------------------------------------------------
@@ -2975,9 +2996,9 @@ class float(object)
  |      Return a hexadecimal representation of a floating-point number.
  |
  |      &gt;&gt;&gt; (-0.1).hex()
- |      &#39;-0x1.999999999999ap-4&#39;
+ |      '-0x1.999999999999ap-4'
  |      &gt;&gt;&gt; 3.14159.hex()
- |      &#39;0x1.921f9f01b866ep+1&#39;
+ |      '0x1.921f9f01b866ep+1'
  |
  |  is_integer(self, /)
  |      Return True if the float is an integer.
@@ -2986,23 +3007,23 @@ class float(object)
  |  Class methods defined here:
  |
  |  __getformat__(typestr, /)
- |      You probably don&#39;t want to use this function.
+ |      You probably don't want to use this function.
  |
  |        typestr
- |          Must be &#39;double&#39; or &#39;float&#39;.
+ |          Must be 'double' or 'float'.
  |
- |      It exists mainly to be used in Python&#39;s test suite.
+ |      It exists mainly to be used in Python's test suite.
  |
- |      This function returns whichever of &#39;unknown&#39;, &#39;IEEE, big-endian&#39; or &#39;IEEE,
- |      little-endian&#39; best describes the format of floating-point numbers used by the
+ |      This function returns whichever of 'unknown', 'IEEE, big-endian' or 'IEEE,
+ |      little-endian' best describes the format of floating-point numbers used by the
  |      C type named by typestr.
  |
  |  fromhex(string, /)
  |      Create a floating-point number from a hexadecimal string.
  |
- |      &gt;&gt;&gt; float.fromhex(&#39;0x1.ffffp10&#39;)
+ |      &gt;&gt;&gt; float.fromhex('0x1.ffffp10')
  |      2047.984375
- |      &gt;&gt;&gt; float.fromhex(&#39;-0x1p-1074&#39;)
+ |      &gt;&gt;&gt; float.fromhex('-0x1p-1074')
  |      -5e-324
  |
  |  ----------------------------------------------------------------------
@@ -3044,8 +3065,8 @@ class float(object)
 <section id="id1">
 <h4>Example<a class="headerlink" href="#id1" title="Link to this heading">#</a></h4>
 <p>Here’s a simple example of using the <code class="docutils literal notranslate"><span class="pre">input()</span></code> function:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter your name: &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, &quot;</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">&quot;!&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter your name: "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"!"</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>In this example:</p>
@@ -3056,21 +3077,21 @@ class float(object)
 </ul>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter your name: &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, &quot;</span> <span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter your name: "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, "</span> <span class="p">,</span> <span class="n">name</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Hello,   xcjk b jkv&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Hello,   xcjk b jkv'
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter your age: &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, &quot;</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">&quot;!&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter your age: "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, "</span> <span class="o">+</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">"!"</span><span class="p">)</span>
 <span class="nb">type</span><span class="p">(</span><span class="n">age</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -3112,7 +3133,7 @@ class float(object)
 <h4>5.1. Important Notes<a class="headerlink" href="#important-notes" title="Link to this heading">#</a></h4>
 <ul>
 <li><p><strong>Type Conversion</strong>: Since <code class="docutils literal notranslate"><span class="pre">input()</span></code> always returns the input as a string, you may need to convert it to the appropriate type (e.g., <code class="docutils literal notranslate"><span class="pre">int</span></code>, <code class="docutils literal notranslate"><span class="pre">float</span></code>) depending on the context.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter your age: &quot;</span><span class="p">))</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">age</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter your age: "</span><span class="p">))</span>
 </pre></div>
 </div>
 </li>
@@ -3128,10 +3149,10 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <p><strong><code class="docutils literal notranslate"><span class="pre">input(prompt)</span></code></strong> prompts for and returns input as a string. Hence, if the user inputs a integer, the code should convert the string to an integer and then proceed.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Hello, </span><span class="se">\n</span><span class="s2">How are you?  &quot;</span><span class="p">)</span> <span class="c1"># \n means new line</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">a</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Hello, </span><span class="se">\n</span><span class="s2">How are you?  "</span><span class="p">)</span> <span class="c1"># \n means new line</span>
 
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================== </span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================== </span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">a</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -3139,9 +3160,9 @@ So far we've hardcoded values. In real programs, you often need to get data from
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">try_something</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Type something here and it will be stored in variable try_something </span><span class="se">\t</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">try_something</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Type something here and it will be stored in variable try_something </span><span class="se">\t</span><span class="s2">"</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================== </span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================== </span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">try_something</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -3149,15 +3170,15 @@ So far we've hardcoded values. In real programs, you often need to get data from
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">number</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter number: &quot;</span><span class="p">)</span>
-<span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter name: &quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">number</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter number: "</span><span class="p">)</span>
+<span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter name: "</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Printing type of a input value&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================== </span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Type of number&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">number</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================== </span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Type of name&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">name</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Printing type of a input value"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================== </span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Type of number"</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">number</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================== </span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Type of name"</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">name</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -3181,16 +3202,16 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <section id="id2">
 <h4>Example<a class="headerlink" href="#id2" title="Link to this heading">#</a></h4>
 <p>Here’s an example where the user is allowed to input a mathematical expression, and <code class="docutils literal notranslate"><span class="pre">eval()</span></code> evaluates it:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">expression</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter a mathematical expression: &quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">expression</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter a mathematical expression: "</span><span class="p">)</span>
 <span class="n">result</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">expression</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The result is:&quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The result is:"</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">expression</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter a mathematical expression: &quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">expression</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Enter a mathematical expression: "</span><span class="p">)</span>
 <span class="n">result</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">expression</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The result is:&quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"The result is:"</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3218,11 +3239,11 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Accept one integer and one float number from the user and calculate the addition of both the numbers.</span>
-<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter first number: &quot;</span><span class="p">))</span>
-<span class="n">num2</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter second number: &quot;</span><span class="p">))</span>
+<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter first number: "</span><span class="p">))</span>
+<span class="n">num2</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter second number: "</span><span class="p">))</span>
 
 <span class="n">result</span><span class="o">=</span><span class="p">(</span><span class="n">num1</span><span class="o">+</span><span class="n">num2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Final result is: &quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Final result is: "</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3231,17 +3252,17 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Write code to get three numbers and add first 2 number and multiply with third number</span>
 
-<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter first number: &quot;</span><span class="p">))</span>   <span class="c1"># converting input value to integer</span>
-<span class="n">num2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter second number: &quot;</span><span class="p">))</span>  <span class="c1"># converting input value to integer</span>
-<span class="n">num3</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter third number: &quot;</span><span class="p">))</span>   <span class="c1"># converting input value to integer</span>
+<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter first number: "</span><span class="p">))</span>   <span class="c1"># converting input value to integer</span>
+<span class="n">num2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter second number: "</span><span class="p">))</span>  <span class="c1"># converting input value to integer</span>
+<span class="n">num3</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter third number: "</span><span class="p">))</span>   <span class="c1"># converting input value to integer</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;First Number: &quot;</span><span class="p">,</span> <span class="n">num1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Second Number: &quot;</span><span class="p">,</span> <span class="n">num2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Third Number: &quot;</span><span class="p">,</span> <span class="n">num3</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"First Number: "</span><span class="p">,</span> <span class="n">num1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Second Number: "</span><span class="p">,</span> <span class="n">num2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Third Number: "</span><span class="p">,</span> <span class="n">num3</span><span class="p">)</span>
 
 <span class="n">result</span><span class="o">=</span><span class="p">(</span><span class="n">num1</span><span class="o">+</span><span class="n">num2</span><span class="p">)</span><span class="o">*</span><span class="n">num3</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Final result is: &quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Final result is: "</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3253,19 +3274,19 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <span class="c1">#Step 2. Divide second and third number</span>
 <span class="c1">#Step3. Add Step 1 and Step 2 outputs.</span>
 
-<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter first number: &quot;</span><span class="p">))</span>
-<span class="n">num2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter second number: &quot;</span><span class="p">))</span>
-<span class="n">num3</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter third number: &quot;</span><span class="p">))</span>
-<span class="n">num4</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter fourth number: &quot;</span><span class="p">))</span>
+<span class="n">num1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter first number: "</span><span class="p">))</span>
+<span class="n">num2</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter second number: "</span><span class="p">))</span>
+<span class="n">num3</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter third number: "</span><span class="p">))</span>
+<span class="n">num4</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter fourth number: "</span><span class="p">))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;First Number: &quot;</span><span class="p">,</span> <span class="n">num1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Second Number: &quot;</span><span class="p">,</span> <span class="n">num2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Third Number: &quot;</span><span class="p">,</span> <span class="n">num3</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Fourth number: &quot;</span><span class="p">,</span> <span class="n">num4</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"First Number: "</span><span class="p">,</span> <span class="n">num1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Second Number: "</span><span class="p">,</span> <span class="n">num2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Third Number: "</span><span class="p">,</span> <span class="n">num3</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Fourth number: "</span><span class="p">,</span> <span class="n">num4</span><span class="p">)</span>
 
 <span class="n">result</span><span class="o">=</span><span class="p">(</span><span class="n">num1</span><span class="o">*</span><span class="n">num4</span><span class="p">)</span><span class="o">+</span><span class="p">(</span><span class="n">num2</span><span class="o">/</span><span class="n">num3</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Final result is: &quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Final result is: "</span><span class="p">,</span> <span class="n">result</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3275,10 +3296,10 @@ So far we've hardcoded values. In real programs, you often need to get data from
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let’s see how to accept float value from a user in Python.</span>
 <span class="c1"># You need to convert user input to the float number using</span>
 <span class="c1"># the **`float()`** function as we did for the integer value.</span>
-<span class="n">float_number</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Enter float number: &quot;</span><span class="p">))</span>  <span class="c1"># converting input value to float</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;input float number is: &quot;</span><span class="p">,</span> <span class="n">float_number</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;type is:&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">float_number</span><span class="p">))</span>
+<span class="n">float_number</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">"Enter float number: "</span><span class="p">))</span>  <span class="c1"># converting input value to float</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"input float number is: "</span><span class="p">,</span> <span class="n">float_number</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"type is:"</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">float_number</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>

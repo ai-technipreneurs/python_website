@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -530,7 +530,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="lecture-3-strings-and-files">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="lecture-3-strings-and-files">
 <h1>Lecture 3 — Strings and Files<a class="headerlink" href="#lecture-3-strings-and-files" title="Link to this heading">#</a></h1>
 <p><a id="lecture-3-strings-and-files"></a></p>
 <div align="center" style="  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  border-radius: 16px;  padding: 30px 25px 20px;  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);  margin-bottom: 20px;  position: relative;  overflow: hidden;"><div style="  position: absolute; top: 0; left: 0; right: 0; bottom: 0;  background: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),              radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);  pointer-events: none;"></div><div style="position: relative; z-index: 1;"><p style="color: rgba(255,255,255,0.9); font-size: 0.85em; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 5px; font-family: 'Segoe UI', sans-serif;">Lecture 3 of 18 — Progress: 17%</p><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFD700;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><h1 style="color: #ffffff; font-size: 2.2em; margin: 15px 0 5px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); font-family: 'Segoe UI', sans-serif;">PyPro-SCiDaS</h1><p style="color: rgba(255,255,255,0.85); font-size: 1.05em; margin: 5px 0 15px; font-family: 'Segoe UI', sans-serif;">An Initiation to Programming using Python (Init2Py)</p><div style="  background: rgba(255,255,255,0.12);  backdrop-filter: blur(10px);  border: 1px solid rgba(255,255,255,0.2);  border-radius: 12px;  padding: 15px 20px;  display: inline-block;  margin: 10px 0;"><h2 style="color: #ffffff; font-size: 1.4em; margin: 0; text-shadow: 1px 1px 4px rgba(0,0,0,0.2); font-family: 'Segoe UI', sans-serif;">📝 Lecture 3 — Strings and Files</h2></div><p style="color: #ffffff; font-size: 0.8em; margin: 15px 0 0; font-family: 'Segoe UI', sans-serif;">Python Proficiency for Scientific Computing and Data Science</p><div style="background: rgba(255,255,255,0.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; padding: 12px 20px; margin: 15px auto 5px; display: inline-block; text-align: center;">
@@ -739,22 +760,22 @@ A string variable is defined in the traditional manner by direct assignment usin
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch1</span> <span class="o">=</span> <span class="s1">&#39;Will you be at the meeting tonight?&#39;</span>
-<span class="n">ch2</span> <span class="o">=</span> <span class="s1">&#39;&quot;Yes,&quot; he replies.&#39;</span>
-<span class="n">ch3</span> <span class="o">=</span> <span class="s2">&quot;Alright, I would appreciate it.&quot;</span>
-<span class="n">ch4</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;This sentence is a long string containing all types of quotes: &quot; &#39; « » as well as many special characters.&quot;&quot;&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch1</span> <span class="o">=</span> <span class="s1">'Will you be at the meeting tonight?'</span>
+<span class="n">ch2</span> <span class="o">=</span> <span class="s1">'"Yes," he replies.'</span>
+<span class="n">ch3</span> <span class="o">=</span> <span class="s2">"Alright, I would appreciate it."</span>
+<span class="n">ch4</span> <span class="o">=</span> <span class="s2">"""This sentence is a long string containing all types of quotes: " ' « » as well as many special characters."""</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">ch1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">ch2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">ch3</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">ch4</span><span class="p">)</span>
 </pre></div>
@@ -842,13 +863,13 @@ These operations make it easy to manipulate and extract data from strings, which
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch</span><span class="o">=</span><span class="s2">&quot;Christelle&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="c1"># returns &#39;C&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span> <span class="c1"># returns &#39;r&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="c1"># returns &#39;e&#39;, the last element of ch</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[:</span><span class="mi">6</span><span class="p">])</span> <span class="c1"># returns &#39;Christ&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">6</span> <span class="p">:])</span> <span class="c1"># returns &#39;elle&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">10</span><span class="p">:</span><span class="mi">2</span><span class="p">])</span> <span class="c1"># returns &#39;Crsel&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch</span><span class="o">=</span><span class="s2">"Christelle"</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="c1"># returns 'C'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span> <span class="c1"># returns 'r'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="c1"># returns 'e', the last element of ch</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[:</span><span class="mi">6</span><span class="p">])</span> <span class="c1"># returns 'Christ'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">6</span> <span class="p">:])</span> <span class="c1"># returns 'elle'</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ch</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">10</span><span class="p">:</span><span class="mi">2</span><span class="p">])</span> <span class="c1"># returns 'Crsel'</span>
 </pre></div>
 </div>
 </div>
@@ -891,8 +912,8 @@ print(len(ch))  # returns 37; The string 'ch' consists of 37 characters, includi
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch</span> <span class="o">=</span> <span class="s2">&quot;This is a string of several words&quot;</span>
-<span class="nb">len</span><span class="p">(</span><span class="n">ch</span><span class="p">)</span>  <span class="c1"># returns 36; The string &#39;ch&#39; consists of 36 characters, including spaces.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ch</span> <span class="o">=</span> <span class="s2">"This is a string of several words"</span>
+<span class="nb">len</span><span class="p">(</span><span class="n">ch</span><span class="p">)</span>  <span class="c1"># returns 36; The string 'ch' consists of 36 characters, including spaces.</span>
 </pre></div>
 </div>
 </div>
@@ -924,15 +945,15 @@ print(result)  # Outputs: Hello World
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="s2">&quot;One small step for man,&quot;</span>
-<span class="n">y</span> <span class="o">=</span> <span class="s2">&quot;one giant leap for mankind.&quot;</span>
-<span class="n">z</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="s2">&quot; &quot;</span> <span class="o">+</span> <span class="n">y</span>  <span class="c1"># Concatenates the two strings with a space in between</span>
-<span class="n">z</span>  <span class="c1"># Outputs: &#39;Un petit pas pour l&#39;homme, un grand pas pour l&#39;humanité&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="s2">"One small step for man,"</span>
+<span class="n">y</span> <span class="o">=</span> <span class="s2">"one giant leap for mankind."</span>
+<span class="n">z</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">y</span>  <span class="c1"># Concatenates the two strings with a space in between</span>
+<span class="n">z</span>  <span class="c1"># Outputs: 'Un petit pas pour l'homme, un grand pas pour l'humanité'</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&quot;Un petit pas pour l&#39;homme, un grand pas pour l&#39;humanité.&quot;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>"Un petit pas pour l'homme, un grand pas pour l'humanité."
 </pre></div>
 </div>
 </div>
@@ -965,16 +986,16 @@ print(result)  # Outputs: 'The price of the pen is 5 dollars'
 </div>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="s1">&#39;The price of the pen is&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="s1">'The price of the pen is'</span>
 <span class="n">y</span> <span class="o">=</span> <span class="mi">5</span>
-<span class="n">z</span> <span class="o">=</span> <span class="s1">&#39;dollars&#39;</span>
-<span class="n">ch</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="s2">&quot; &quot;</span> <span class="o">+</span> <span class="s2">&quot; &quot;</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">y</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot; &quot;</span> <span class="o">+</span> <span class="n">z</span>
-<span class="n">ch</span> <span class="c1"># returns &#39;The price of the pen is5euros&#39;</span>
+<span class="n">z</span> <span class="o">=</span> <span class="s1">'dollars'</span>
+<span class="n">ch</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">y</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">z</span>
+<span class="n">ch</span> <span class="c1"># returns 'The price of the pen is5euros'</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;Le prix du stylo est  5 euros&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'Le prix du stylo est  5 euros'
 </pre></div>
 </div>
 </div>
@@ -998,7 +1019,7 @@ These methods allow for operations such as converting text to different cases, s
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">title</span> <span class="o">=</span> <span class="s2">&quot;Python course&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">title</span> <span class="o">=</span> <span class="s2">"Python course"</span>
 <span class="n">help</span><span class="p">(</span><span class="n">title</span><span class="o">.</span><span class="n">replace</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1006,28 +1027,28 @@ These methods allow for operations such as converting text to different cases, s
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">enfant</span><span class="p">,</span> <span class="n">peluche</span> <span class="o">=</span> <span class="s2">&quot;Calvin&quot;</span><span class="p">,</span> <span class="s1">&#39;Hobbes&#39;</span>  <span class="c1"># Multiple assignment</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">enfant</span><span class="p">,</span> <span class="n">peluche</span> <span class="o">=</span> <span class="s2">"Calvin"</span><span class="p">,</span> <span class="s1">'Hobbes'</span>  <span class="c1"># Multiple assignment</span>
 
-<span class="n">titre</span> <span class="o">=</span> <span class="n">enfant</span> <span class="o">+</span> <span class="s1">&#39; et &#39;</span> <span class="o">+</span> <span class="n">peluche</span>  <span class="c1"># +: String concatenation</span>
+<span class="n">titre</span> <span class="o">=</span> <span class="n">enfant</span> <span class="o">+</span> <span class="s1">' et '</span> <span class="o">+</span> <span class="n">peluche</span>  <span class="c1"># +: String concatenation</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;et&#39;</span><span class="p">,</span> <span class="s1">&#39;&amp;&#39;</span><span class="p">))</span>  <span class="c1"># Substring replacement: &#39;Calvin &amp; Hobbes&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'et'</span><span class="p">,</span> <span class="s1">'&amp;'</span><span class="p">))</span>  <span class="c1"># Substring replacement: 'Calvin &amp; Hobbes'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39; &amp; &#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39; et &#39;</span><span class="p">)))</span>  <span class="c1"># Splitting and joining</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">' &amp; '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">' et '</span><span class="p">)))</span>  <span class="c1"># Splitting and joining</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Hobbes&#39;</span> <span class="ow">in</span> <span class="n">titre</span><span class="p">)</span>  <span class="c1"># in: Inclusion test</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Hobbes'</span> <span class="ow">in</span> <span class="n">titre</span><span class="p">)</span>  <span class="c1"># in: Inclusion test</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">&quot;Hobbes&quot;</span><span class="p">))</span>  <span class="c1"># str.find: Substring search</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">"Hobbes"</span><span class="p">))</span>  <span class="c1"># str.find: Substring search</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="s1">&#39;-&#39;</span><span class="p">))</span>  <span class="c1"># &#39;-------Calvin et Hobbes-------&#39;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">titre</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="s1">'-'</span><span class="p">))</span>  <span class="c1"># '-------Calvin et Hobbes-------'</span>
 
 <span class="nb">dir</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>  <span class="c1"># Lists all string methods</span>
 </pre></div>
@@ -1067,16 +1088,16 @@ We will illustrate just one example using the <code>str.format()</code> method. 
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{nom}</span><span class="s2"> a </span><span class="si">{age}</span><span class="s2"> ans&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">nom</span><span class="o">=</span><span class="s1">&#39;Calvin&#39;</span><span class="p">,</span> <span class="n">age</span><span class="o">=</span><span class="mi">6</span><span class="p">))</span> <span class="c1"># &#39;Calvin a 6 ans&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{nom}</span><span class="s2"> a </span><span class="si">{age}</span><span class="s2"> ans"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">nom</span><span class="o">=</span><span class="s1">'Calvin'</span><span class="p">,</span> <span class="n">age</span><span class="o">=</span><span class="mi">6</span><span class="p">))</span> <span class="c1"># 'Calvin a 6 ans'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{}</span><span class="s2"> a </span><span class="si">{}</span><span class="s2"> ans&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="s1">&#39;Calvin&#39;</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span> <span class="c1"># Shortcut &#39;Calvin a 6 ans&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{}</span><span class="s2"> a </span><span class="si">{}</span><span class="s2"> ans"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="s1">'Calvin'</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span> <span class="c1"># Shortcut 'Calvin a 6 ans'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="n">pi</span> <span class="o">=</span> <span class="mf">3.1415926535897931</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{x:f}</span><span class="s2"> </span><span class="si">{x:.2f}</span><span class="s2"> </span><span class="si">{y:f}</span><span class="s2"> </span><span class="si">{y:g}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">pi</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">pi</span><span class="o">*</span><span class="mf">1e9</span><span class="p">))</span> <span class="c1"># &#39;3.141593 3.14 3141592653.589793 3.14159e+09&#39;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{x:f}</span><span class="s2"> </span><span class="si">{x:.2f}</span><span class="s2"> </span><span class="si">{y:f}</span><span class="s2"> </span><span class="si">{y:g}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="n">pi</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">pi</span><span class="o">*</span><span class="mf">1e9</span><span class="p">))</span> <span class="c1"># '3.141593 3.14 3141592653.589793 3.14159e+09'</span>
 </pre></div>
 </div>
 </div>
@@ -1106,14 +1127,14 @@ font-family:'Segoe UI', sans-serif;
 </ul>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Calvin and Hobbes</span><span class="se">\n</span><span class="s2">Scientific progress goes &#39;boink&#39;&quot;</span><span class="p">)</span> <span class="c1"># Calvin and Hobbes Scientific progress goes &#39;boink&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Calvin and Hobbes</span><span class="se">\n</span><span class="s2">Scientific progress goes 'boink'"</span><span class="p">)</span> <span class="c1"># Calvin and Hobbes Scientific progress goes 'boink'</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{0}</span><span class="s2"> fois </span><span class="si">{1}</span><span class="s2"> font </span><span class="si">{2}</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="o">*</span><span class="mi">4</span><span class="p">))</span> <span class="c1"># Formatting and display</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="si">{0}</span><span class="s2"> fois </span><span class="si">{1}</span><span class="s2"> font </span><span class="si">{2}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="o">*</span><span class="mi">4</span><span class="p">))</span> <span class="c1"># Formatting and display</span>
 <span class="c1"># Output: 3 fois 4 font 12</span>
 <span class="c1"># A small exercise in this section is to display a multiplication table.</span>
 </pre></div>
@@ -1357,7 +1378,7 @@ this is really cool
 <p>Now let’s open this file in Python:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;testfile.txt&#39;</span><span class="p">,</span><span class="s1">&#39;r&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'testfile.txt'</span><span class="p">,</span><span class="s1">'r'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1408,7 +1429,7 @@ We can see that the file handle points to the 4th byte (index number 3) in the f
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;i&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'i'
 </pre></div>
 </div>
 </div>
@@ -1422,7 +1443,7 @@ We can see that the file handle points to the 4th byte (index number 3) in the f
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>  <span class="c1"># can&#39;t read anymore because the file is closed.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>  <span class="c1"># can't read anymore because the file is closed.</span>
 </pre></div>
 </div>
 </div>
@@ -1452,7 +1473,7 @@ The file we are using is a long series of characters, but two of the characters 
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;testfile.txt&#39;</span><span class="p">,</span><span class="s1">&#39;r&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'testfile.txt'</span><span class="p">,</span><span class="s1">'r'</span><span class="p">)</span>
 <span class="n">lines</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span>
 <span class="n">f</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>  <span class="c1"># Always close the file when you are done with it</span>
@@ -1460,7 +1481,7 @@ The file we are using is a long series of characters, but two of the characters 
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;fghij\n&#39;, &#39;aims class\n&#39;, &#39;Rwanda 2025\n&#39;, &#39;this is really cool&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['fghij\n', 'aims class\n', 'Rwanda 2025\n', 'this is really cool']
 </pre></div>
 </div>
 </div>
@@ -1472,7 +1493,7 @@ method to get rid of the string.</p>
 or list extensions:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;testfile.txt&#39;</span><span class="p">,</span><span class="s1">&#39;r&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'testfile.txt'</span><span class="p">,</span><span class="s1">'r'</span><span class="p">)</span>
 <span class="n">lines</span> <span class="o">=</span> <span class="p">[</span><span class="n">line</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">f</span><span class="p">]</span>
 <span class="n">f</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span>
@@ -1480,7 +1501,7 @@ or list extensions:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;fghij&#39;, &#39;aims class&#39;, &#39;Rwanda 2025&#39;, &#39;this is really cool&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['fghij', 'aims class', 'Rwanda 2025', 'this is really cool']
 </pre></div>
 </div>
 </div>
@@ -1488,7 +1509,7 @@ or list extensions:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">lines</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;testfile.txt&#39;</span><span class="p">,</span><span class="s1">&#39;r&#39;</span><span class="p">)</span>
+<span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'testfile.txt'</span><span class="p">,</span><span class="s1">'r'</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">f</span><span class="p">:</span>
     <span class="n">lines</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">line</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
 <span class="n">f</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -1529,8 +1550,8 @@ Writing to a file uses the <code>write()</code> command, which accepts a string.
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">outfile</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;outfile.txt&#39;</span><span class="p">,</span><span class="s1">&#39;w&#39;</span><span class="p">)</span>
-<span class="n">outfile</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">&#39;This is the first line!&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">outfile</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'outfile.txt'</span><span class="p">,</span><span class="s1">'w'</span><span class="p">)</span>
+<span class="n">outfile</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'This is the first line!'</span><span class="p">)</span>
 <span class="n">outfile</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
 </pre></div>
 </div>

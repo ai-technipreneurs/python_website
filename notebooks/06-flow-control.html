@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -530,7 +530,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="lecture-6-flow-control-and-loops">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="lecture-6-flow-control-and-loops">
 <h1>Lecture 6 — Flow Control and Loops<a class="headerlink" href="#lecture-6-flow-control-and-loops" title="Link to this heading">#</a></h1>
 <p><a id="lecture-6-flow-control-and-loops"></a></p>
 <div align="center" style="  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  border-radius: 16px;  padding: 30px 25px 20px;  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);  margin-bottom: 20px;  position: relative;  overflow: hidden;"><div style="  position: absolute; top: 0; left: 0; right: 0; bottom: 0;  background: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),              radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);  pointer-events: none;"></div><div style="position: relative; z-index: 1;"><p style="color: rgba(255,255,255,0.9); font-size: 0.85em; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 5px; font-family: 'Segoe UI', sans-serif;">Lecture 6 of 18 — Progress: 33%</p><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#4CAF50;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#FFD700;margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.25);margin:0 3px;"></span><h1 style="color: #ffffff; font-size: 2.2em; margin: 15px 0 5px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); font-family: 'Segoe UI', sans-serif;">PyPro-SCiDaS</h1><p style="color: rgba(255,255,255,0.85); font-size: 1.05em; margin: 5px 0 15px; font-family: 'Segoe UI', sans-serif;">An Initiation to Programming using Python (Init2Py)</p><div style="  background: rgba(255,255,255,0.12);  backdrop-filter: blur(10px);  border: 1px solid rgba(255,255,255,0.2);  border-radius: 12px;  padding: 15px 20px;  display: inline-block;  margin: 10px 0;"><h2 style="color: #ffffff; font-size: 1.4em; margin: 0; text-shadow: 1px 1px 4px rgba(0,0,0,0.2); font-family: 'Segoe UI', sans-serif;">🔀 Lecture 6 — Flow Control and Loops</h2></div><p style="color: #ffffff; font-size: 0.8em; margin: 15px 0 0; font-family: 'Segoe UI', sans-serif;">Python Proficiency for Scientific Computing and Data Science</p><div style="background: rgba(255,255,255,0.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; padding: 12px 20px; margin: 15px auto 5px; display: inline-block; text-align: center;">
@@ -616,26 +637,26 @@ Click to show solution
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Exercise 1: Grade classifier</span>
 <span class="n">score</span> <span class="o">=</span> <span class="mi">85</span>
 <span class="k">if</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">90</span><span class="p">:</span>
-    <span class="n">grade</span> <span class="o">=</span> <span class="s2">&quot;A&quot;</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"A"</span>
 <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">80</span><span class="p">:</span>
-    <span class="n">grade</span> <span class="o">=</span> <span class="s2">&quot;B&quot;</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"B"</span>
 <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">70</span><span class="p">:</span>
-    <span class="n">grade</span> <span class="o">=</span> <span class="s2">&quot;C&quot;</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"C"</span>
 <span class="k">elif</span> <span class="n">score</span> <span class="o">&gt;=</span> <span class="mi">60</span><span class="p">:</span>
-    <span class="n">grade</span> <span class="o">=</span> <span class="s2">&quot;D&quot;</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"D"</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="n">grade</span> <span class="o">=</span> <span class="s2">&quot;F&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Score </span><span class="si">{</span><span class="n">score</span><span class="si">}</span><span class="s2"> -&gt; Grade </span><span class="si">{</span><span class="n">grade</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="n">grade</span> <span class="o">=</span> <span class="s2">"F"</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Score </span><span class="si">{</span><span class="n">score</span><span class="si">}</span><span class="s2"> -&gt; Grade </span><span class="si">{</span><span class="n">grade</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 
 <span class="c1"># Exercise 2: FizzBuzz</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">31</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">3</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;FizzBuzz&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"FizzBuzz"</span><span class="p">)</span>
     <span class="k">elif</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">3</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Fizz&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Fizz"</span><span class="p">)</span>
     <span class="k">elif</span> <span class="n">i</span> <span class="o">%</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Buzz&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Buzz"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
 
@@ -646,7 +667,7 @@ Click to show solution
 <span class="k">while</span> <span class="n">n</span> <span class="o">&lt;=</span> <span class="mi">100</span><span class="p">:</span>
     <span class="n">total</span> <span class="o">+=</span> <span class="n">n</span>
     <span class="n">n</span> <span class="o">+=</span> <span class="mi">1</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Sum from 1 to 100 = </span><span class="si">{</span><span class="n">total</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Sum from 1 to 100 = </span><span class="si">{</span><span class="n">total</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 
 <span class="c1"># Exercise 4: Even squares with list comprehension</span>
@@ -664,7 +685,7 @@ Click to show solution
             <span class="k">break</span>
     <span class="k">if</span> <span class="n">is_prime</span><span class="p">:</span>
         <span class="n">primes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">num</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Primes (2-100): </span><span class="si">{</span><span class="n">primes</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Primes (2-100): </span><span class="si">{</span><span class="n">primes</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -791,21 +812,21 @@ It is crucial to observe the essential role of <i>indentation</i>, which delinea
 </p>
 </div><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Instructions with a simple &quot;if&quot; clause</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Instructions with a simple "if" clause</span>
 <span class="n">a</span> <span class="o">=</span> <span class="mi">150</span>
 <span class="k">if</span> <span class="p">(</span><span class="n">a</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;a exceeds 100&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"a exceeds 100"</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 
 <span class="c1"># Instructions with the if...else clause</span>
 <span class="n">x</span> <span class="o">=</span> <span class="mi">65</span>
 <span class="k">if</span> <span class="p">(</span><span class="n">x</span> <span class="o">&gt;</span> <span class="mi">70</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x exceeds 70&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x exceeds 70"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x does not exceed 100&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x does not exceed 100"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -846,11 +867,11 @@ else:<br>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Conditional check</span>
 <span class="n">x</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x is positive&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x is positive"</span><span class="p">)</span>
 <span class="k">elif</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">0</span> <span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x is negative&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"x is negative"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x is zero&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"x is zero"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -910,13 +931,13 @@ In this example, there is an <code>if</code> statement nested within another <co
 <span class="n">b</span> <span class="o">=</span> <span class="mi">10</span>
 
 <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;a is greater than b&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"a is greater than b"</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">a</span> <span class="o">-</span> <span class="n">b</span> <span class="o">&gt;</span> <span class="mi">5</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The difference between a and b is greater than 5&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"The difference between a and b is greater than 5"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The difference between a and b is 5 or less&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"The difference between a and b is 5 or less"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;a is not greater than b&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"a is not greater than b"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -930,24 +951,24 @@ The difference between a and b is 5 or less
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Nested if clauses for animal classification</span>
-<span class="n">phylum</span> <span class="o">=</span> <span class="s2">&quot;vertebrates&quot;</span>
-<span class="n">animal_class</span> <span class="o">=</span> <span class="s2">&quot;mammals&quot;</span>
-<span class="n">order</span> <span class="o">=</span> <span class="s2">&quot;carnivores&quot;</span>
-<span class="n">family</span> <span class="o">=</span> <span class="s2">&quot;felines&quot;</span>
+<span class="n">phylum</span> <span class="o">=</span> <span class="s2">"vertebrates"</span>
+<span class="n">animal_class</span> <span class="o">=</span> <span class="s2">"mammals"</span>
+<span class="n">order</span> <span class="o">=</span> <span class="s2">"carnivores"</span>
+<span class="n">family</span> <span class="o">=</span> <span class="s2">"felines"</span>
 
-<span class="k">if</span> <span class="n">phylum</span> <span class="o">==</span> <span class="s2">&quot;vertebrates&quot;</span><span class="p">:</span>
-    <span class="k">if</span> <span class="n">animal_class</span> <span class="o">==</span> <span class="s2">&quot;mammals&quot;</span><span class="p">:</span>
-        <span class="k">if</span> <span class="n">order</span> <span class="o">==</span> <span class="s2">&quot;carnivores&quot;</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">family</span> <span class="o">==</span> <span class="s2">&quot;felines&quot;</span><span class="p">:</span>
-                <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It might be a cat&quot;</span><span class="p">)</span>
+<span class="k">if</span> <span class="n">phylum</span> <span class="o">==</span> <span class="s2">"vertebrates"</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">animal_class</span> <span class="o">==</span> <span class="s2">"mammals"</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">order</span> <span class="o">==</span> <span class="s2">"carnivores"</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">family</span> <span class="o">==</span> <span class="s2">"felines"</span><span class="p">:</span>
+                <span class="nb">print</span><span class="p">(</span><span class="s2">"It might be a cat"</span><span class="p">)</span>
             <span class="k">else</span><span class="p">:</span>
-                <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It&#39;s a carnivore but not a feline&quot;</span><span class="p">)</span>
+                <span class="nb">print</span><span class="p">(</span><span class="s2">"It's a carnivore but not a feline"</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It&#39;s a mammal but not a carnivore&quot;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"It's a mammal but not a carnivore"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;It&#39;s a vertebrate but not a mammal&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"It's a vertebrate but not a mammal"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Not a vertebrate&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Not a vertebrate"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1017,7 +1038,7 @@ As with the <code>if</code> structure, the condition is first evaluated, and if 
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">1</span> <span class="c1"># Initialization of the variable x</span>
 <span class="k">while</span> <span class="p">(</span><span class="n">x</span> <span class="o">&lt;</span> <span class="mi">10</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The value of x is &#39;</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'The value of x is '</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
     <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span> <span class="c1"># Increment of the variable x</span>
 </pre></div>
 </div>
@@ -1038,7 +1059,7 @@ The value of x is  9
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;apples&#39;</span><span class="p">,</span> <span class="s1">&#39;oranges&#39;</span><span class="p">,</span> <span class="s1">&#39;strawberries&#39;</span><span class="p">,</span> <span class="s1">&#39;bananas&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'apples'</span><span class="p">,</span> <span class="s1">'oranges'</span><span class="p">,</span> <span class="s1">'strawberries'</span><span class="p">,</span> <span class="s1">'bananas'</span><span class="p">]</span>
 <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="k">while</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">fruits</span><span class="p">):</span>
     <span class="nb">print</span> <span class="p">(</span><span class="n">fruits</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
@@ -1083,7 +1104,7 @@ for element in sequence_of_values :<br>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">n</span> <span class="o">=</span> <span class="mi">5</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;I repeat myself </span><span class="si">{}</span><span class="s1"> times.&#39;</span> <span class="s1">&#39; (i=</span><span class="si">{}</span><span class="s1">)&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">i</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'I repeat myself </span><span class="si">{}</span><span class="s1"> times.'</span> <span class="s1">' (i=</span><span class="si">{}</span><span class="s1">)'</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">i</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -1099,7 +1120,7 @@ I repeat myself 5 times. (i=4)
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Simple &quot;for...in...&quot; loop</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Simple "for...in..." loop</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">11</span><span class="p">)</span> <span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
 </pre></div>
@@ -1122,8 +1143,8 @@ I repeat myself 5 times. (i=4)
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># &quot;for...in...&quot; loop iterating over a string</span>
-<span class="n">listch</span> <span class="o">=</span> <span class="s2">&quot;Hello world&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># "for...in..." loop iterating over a string</span>
+<span class="n">listch</span> <span class="o">=</span> <span class="s2">"Hello world"</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">listch</span> <span class="p">:</span>
     <span class="nb">print</span> <span class="p">(</span> <span class="n">i</span> <span class="p">)</span>
 </pre></div>
@@ -1151,9 +1172,9 @@ d
 <span class="n">listnb</span> <span class="o">=</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">]</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">listnb</span><span class="p">:</span>
     <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">5</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The condition is verified for the element&quot;</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"The condition is verified for the element"</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
     <span class="k">else</span> <span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The condition is not verified for the element&quot;</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"The condition is not verified for the element"</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1168,12 +1189,12 @@ The condition is not verified for the element 6
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Combining a `for...in...` Loop with an `if` Clause</span>
-<span class="n">mych</span> <span class="o">=</span> <span class="s2">&quot;Hello World&quot;</span>
+<span class="n">mych</span> <span class="o">=</span> <span class="s2">"Hello World"</span>
 <span class="k">for</span> <span class="n">lettre</span> <span class="ow">in</span> <span class="n">mych</span> <span class="p">:</span>
-    <span class="k">if</span> <span class="n">lettre</span> <span class="ow">in</span> <span class="s2">&quot;AEIOUYaeiouy&quot;</span><span class="p">:</span>
-        <span class="nb">print</span> <span class="p">(</span><span class="s1">&#39;The letter&#39;</span><span class="p">,</span> <span class="n">lettre</span><span class="p">,</span> <span class="s1">&#39;is a vowel&#39;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">lettre</span> <span class="ow">in</span> <span class="s2">"AEIOUYaeiouy"</span><span class="p">:</span>
+        <span class="nb">print</span> <span class="p">(</span><span class="s1">'The letter'</span><span class="p">,</span> <span class="n">lettre</span><span class="p">,</span> <span class="s1">'is a vowel'</span><span class="p">)</span>
     <span class="k">else</span> <span class="p">:</span>
-        <span class="nb">print</span> <span class="p">(</span><span class="s1">&#39;The letter&#39;</span><span class="p">,</span> <span class="n">lettre</span><span class="p">,</span> <span class="s1">&#39;is a consonant&#39;</span><span class="p">)</span>
+        <span class="nb">print</span> <span class="p">(</span><span class="s1">'The letter'</span><span class="p">,</span> <span class="n">lettre</span><span class="p">,</span> <span class="s1">'is a consonant'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1197,14 +1218,14 @@ La lettre d est une consonne
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Combining a `for...in...` Loop with an `if` Clause</span>
 <span class="c1"># Considering the `space` character</span>
-<span class="n">mych</span> <span class="o">=</span> <span class="s2">&quot;Hello World&quot;</span>
+<span class="n">mych</span> <span class="o">=</span> <span class="s2">"Hello World"</span>
 <span class="k">for</span> <span class="n">letter</span> <span class="ow">in</span> <span class="n">mych</span><span class="p">:</span>
-    <span class="k">if</span> <span class="n">letter</span> <span class="ow">in</span> <span class="s2">&quot;AEIOUYaeiouy&quot;</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The letter&#39;</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="s1">&#39;is a vowel&#39;</span><span class="p">)</span>
-    <span class="k">elif</span> <span class="n">letter</span> <span class="o">==</span> <span class="s2">&quot; &quot;</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;This is likely a space&quot;</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">letter</span> <span class="ow">in</span> <span class="s2">"AEIOUYaeiouy"</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'The letter'</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="s1">'is a vowel'</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">letter</span> <span class="o">==</span> <span class="s2">" "</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"This is likely a space"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The letter&#39;</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="s1">&#39;is a consonant&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'The letter'</span><span class="p">,</span> <span class="n">letter</span><span class="p">,</span> <span class="s1">'is a consonant'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1226,10 +1247,10 @@ The letter d is a consonant
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;mango&#39;</span><span class="p">,</span> <span class="s1">&#39;orange&#39;</span><span class="p">,</span> <span class="s1">&#39;apple&#39;</span><span class="p">,</span> <span class="s1">&#39;banana&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'mango'</span><span class="p">,</span> <span class="s1">'orange'</span><span class="p">,</span> <span class="s1">'apple'</span><span class="p">,</span> <span class="s1">'banana'</span><span class="p">]</span>
 <span class="n">costs</span> <span class="o">=</span> <span class="p">[</span><span class="mi">49</span><span class="p">,</span> <span class="mi">99</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">32</span><span class="p">]</span>
 <span class="k">for</span> <span class="n">fruit</span><span class="p">,</span> <span class="n">price</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">fruits</span><span class="p">,</span> <span class="n">costs</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="n">fruit</span><span class="p">,</span> <span class="s2">&quot;costs&quot;</span><span class="p">,</span> <span class="n">price</span><span class="p">,</span> <span class="s2">&quot;cents.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"A"</span><span class="p">,</span> <span class="n">fruit</span><span class="p">,</span> <span class="s2">"costs"</span><span class="p">,</span> <span class="n">price</span><span class="p">,</span> <span class="s2">"cents."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1244,9 +1265,9 @@ A banane costs 32 Rwandan francs.
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">costs</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;mango&#39;</span><span class="p">:</span> <span class="mi">49</span><span class="p">,</span> <span class="s1">&#39;orange&#39;</span><span class="p">:</span> <span class="mi">99</span><span class="p">,</span> <span class="s1">&#39;apple&#39;</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">&#39;banana&#39;</span><span class="p">:</span> <span class="mi">32</span><span class="p">}</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">costs</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'mango'</span><span class="p">:</span> <span class="mi">49</span><span class="p">,</span> <span class="s1">'orange'</span><span class="p">:</span> <span class="mi">99</span><span class="p">,</span> <span class="s1">'apple'</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">'banana'</span><span class="p">:</span> <span class="mi">32</span><span class="p">}</span>
 <span class="k">for</span> <span class="n">fruit</span><span class="p">,</span> <span class="n">price</span> <span class="ow">in</span> <span class="n">costs</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="n">fruit</span><span class="p">,</span> <span class="s2">&quot;costs&quot;</span><span class="p">,</span> <span class="n">price</span><span class="p">,</span> <span class="s2">&quot;cents.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"A"</span><span class="p">,</span> <span class="n">fruit</span><span class="p">,</span> <span class="s2">"costs"</span><span class="p">,</span> <span class="n">price</span><span class="p">,</span> <span class="s2">"cents."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1325,20 +1346,20 @@ This approach is both readable and efficient for generating lists based on speci
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">liste</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">10</span><span class="p">]</span>
 
 <span class="nb">print</span><span class="p">([</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">liste</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">([[</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">**</span><span class="mi">3</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">liste</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">([</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">liste</span> <span class="k">if</span> <span class="n">x</span> <span class="o">&gt;</span> <span class="mi">5</span><span class="p">])</span>  <span class="c1"># filtering with a condition</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="nb">print</span><span class="p">([</span><span class="mi">3</span><span class="o">*</span><span class="n">x</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">liste</span> <span class="k">if</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">&lt;</span> <span class="mi">50</span><span class="p">])</span>  <span class="c1"># same as above</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;================================================&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\t</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"================================================"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="n">liste2</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 <span class="nb">print</span><span class="p">([</span><span class="n">x</span><span class="o">*</span><span class="n">y</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">liste</span> <span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">liste2</span><span class="p">])</span>

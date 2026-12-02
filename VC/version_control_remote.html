@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -789,7 +789,7 @@ $<span class="w"> </span>git<span class="w"> </span>checkout<span class="w"> </s
 if you’re feeling up to it!)</p>
 <p>Step 3 : Update your remote</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>git<span class="w"> </span>add<span class="w"> </span>stats.py
-$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;I added a median function!&quot;</span>
+$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"I added a median function!"</span>
 $<span class="w"> </span>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>median
 </pre></div>
 </div>
@@ -841,7 +841,7 @@ function.</p>
 <p>Now continue the exercise as was done previously with roles swapped.</p>
 <p>Step 3 : Update your remote</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>git<span class="w"> </span>add<span class="w"> </span>test_stats.py
-$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;I added tests to the median function!&quot;</span>
+$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"I added tests to the median function!"</span>
 $<span class="w"> </span>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>median-tests
 </pre></div>
 </div>
@@ -921,11 +921,11 @@ Automatic<span class="w"> </span>merge<span class="w"> </span>failed<span class=
 <p>Git has paused the merge. You can see this with the <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">status</span></code> command.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># On branch master</span>
 <span class="c1"># Unmerged paths:</span>
-<span class="c1">#   (use &quot;git add/rm &lt;file&gt;...&quot; as appropriate to mark resolution)</span>
+<span class="c1">#   (use "git add/rm &lt;file&gt;..." as appropriate to mark resolution)</span>
 <span class="c1">#</span>
 <span class="c1">#       unmerged:      stats.py</span>
 <span class="c1">#</span>
-no<span class="w"> </span>changes<span class="w"> </span>added<span class="w"> </span>to<span class="w"> </span>commit<span class="w"> </span><span class="o">(</span>use<span class="w"> </span><span class="s2">&quot;git add&quot;</span><span class="w"> </span>and/or<span class="w"> </span><span class="s2">&quot;git commit -a&quot;</span><span class="o">)</span>
+no<span class="w"> </span>changes<span class="w"> </span>added<span class="w"> </span>to<span class="w"> </span>commit<span class="w"> </span><span class="o">(</span>use<span class="w"> </span><span class="s2">"git add"</span><span class="w"> </span>and/or<span class="w"> </span><span class="s2">"git commit -a"</span><span class="o">)</span>
 </pre></div>
 </div>
 <p>If you open your <a class="reference external" href="http://stats.py">stats.py</a> file, you’ll notice that git has added some strange
@@ -933,7 +933,7 @@ characters to it. Specifically, you’ll see something like:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span> <span class="n">HEAD</span><span class="p">:</span><span class="n">stats</span><span class="o">.</span><span class="n">py</span>
 <span class="o">**</span> <span class="n">your</span> <span class="n">version</span> <span class="n">of</span> <span class="n">the</span> <span class="n">code</span> <span class="o">**</span>
 <span class="o">=======</span>
-<span class="o">**</span> <span class="n">upstream</span><span class="s1">&#39;s version of the code **</span>
+<span class="o">**</span> <span class="n">upstream</span><span class="s1">'s version of the code **</span>
 <span class="o">&gt;&gt;&gt;&gt;&gt;&gt;&gt;</span> <span class="n">upstream</span><span class="p">:</span><span class="n">stats</span><span class="o">.</span><span class="n">py</span>
 </pre></div>
 </div>
@@ -946,7 +946,7 @@ boss’s <code class="docutils literal notranslate"><span class="pre">median</sp
 <p>Step 1 : Resolve the conflict by editing your <code class="docutils literal notranslate"><span class="pre">stats.py</span></code> file. It should look run as expected and should look exactly like your version, but with the PI’s changes included.</p>
 <p>Step 2 : Add the updated version and commit</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>git<span class="w"> </span>add<span class="w"> </span>stats.py
-$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;merged from upstream&quot;</span>
+$<span class="w"> </span>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"merged from upstream"</span>
 $<span class="w"> </span>git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>master
 </pre></div>
 </div>

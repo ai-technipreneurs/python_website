@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -552,7 +552,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section id="exercice-00">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section id="exercice-00">
 <h1><strong>Exercice 00:</strong><a class="headerlink" href="#exercice-00" title="Link to this heading">#</a></h1>
 <blockquote>
 <div><p><strong>Déclarer une liste vide.</strong></p>
@@ -586,27 +607,27 @@
 <h1><strong>Exercice 05:</strong><a class="headerlink" href="#exercice-05" title="Link to this heading">#</a></h1>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>1. Déclarez une variable liste appelée it_companies et attribuez les valeurs initiales Facebook, Google, Microsoft, Apple, IBM, Oracle et Amazon.
 
-2. Imprimez la liste à l&#39;aide de print()
+2. Imprimez la liste à l'aide de print()
 
-3. Imprimez le nombre d&#39;entreprises dans la liste
+3. Imprimez le nombre d'entreprises dans la liste
 
 4. Imprimez la première, la moyenne et la dernière entreprise
 
-5. Imprimez la liste après avoir modifié l&#39;une des entreprises.
+5. Imprimez la liste après avoir modifié l'une des entreprises.
 
-6. Ajout d&#39;une entreprise informatique à it_companies
+6. Ajout d'une entreprise informatique à it_companies
 
 7. Insérer une entreprise informatique au milieu de la liste des entreprises
 
-8. Changez le nom d&#39;une des it_companies en majuscule (sauf IBM !)
+8. Changez le nom d'une des it_companies en majuscule (sauf IBM !)
 
-9. Joignez les it_companies avec une chaîne &#39;# ; &#39;.
+9. Joignez les it_companies avec une chaîne '# ; '.
 
 10. Vérifier si une certaine entreprise existe dans la liste it_companies.
 
 11. Trier la liste en utilisant la méthode sort()
 
-12. Inversez la liste par ordre décroissant à l&#39;aide de la méthode reverse().
+12. Inversez la liste par ordre décroissant à l'aide de la méthode reverse().
 
 13. Supprimez les 3 premières entreprises de la liste.
 
@@ -629,20 +650,20 @@
 <section id="exercice-06">
 <h1><strong>Exercice 06:</strong><a class="headerlink" href="#exercice-06" title="Link to this heading">#</a></h1>
 <p><strong>Joindre les listes suivantes :</strong></p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>     front_end = [&#39;HTML&#39;, &#39;CSS&#39;, &#39;JS&#39;, &#39;React&#39;, &#39;Redux&#39;]  
-     back_end = [&#39;Node&#39;,&#39;Express&#39;, &#39;MongoDB&#39;]
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>     front_end = ['HTML', 'CSS', 'JS', 'React', 'Redux']  
+     back_end = ['Node','Express', 'MongoDB']
 </pre></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">front_end</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;HTML&#39;</span><span class="p">,</span> <span class="s1">&#39;CSS&#39;</span><span class="p">,</span> <span class="s1">&#39;JS&#39;</span><span class="p">,</span> <span class="s1">&#39;React&#39;</span><span class="p">,</span> <span class="s1">&#39;Redux&#39;</span><span class="p">]</span>  
-<span class="n">back_end</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Node&#39;</span><span class="p">,</span><span class="s1">&#39;Express&#39;</span><span class="p">,</span> <span class="s1">&#39;MongoDB&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">,</span><span class="n">front_end</span><span class="o">+</span><span class="n">back_end</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">front_end</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'HTML'</span><span class="p">,</span> <span class="s1">'CSS'</span><span class="p">,</span> <span class="s1">'JS'</span><span class="p">,</span> <span class="s1">'React'</span><span class="p">,</span> <span class="s1">'Redux'</span><span class="p">]</span>  
+<span class="n">back_end</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Node'</span><span class="p">,</span><span class="s1">'Express'</span><span class="p">,</span> <span class="s1">'MongoDB'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">''</span><span class="p">,</span><span class="n">front_end</span><span class="o">+</span><span class="n">back_end</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> [&#39;HTML&#39;, &#39;CSS&#39;, &#39;JS&#39;, &#39;React&#39;, &#39;Redux&#39;, &#39;Node&#39;, &#39;Express&#39;, &#39;MongoDB&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> ['HTML', 'CSS', 'JS', 'React', 'Redux', 'Node', 'Express', 'MongoDB']
 </pre></div>
 </div>
 </div>
@@ -654,11 +675,11 @@
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>     ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
      
 
-1. Trier la liste et trouver l&#39;âge minimum et maximum.
-2. Ajoutez à nouveau l&#39;âge minimum et l&#39;âge maximum à la liste.
-3. Trouvez l&#39;âge médian (un élément du milieu ou deux éléments du milieu divisés par deux).
-4. Trouvez l&#39;âge moyen (somme de tous les éléments divisée par leur nombre).
-4. Trouver l&#39;intervalle des âges (max moins min)
+1. Trier la liste et trouver l'âge minimum et maximum.
+2. Ajoutez à nouveau l'âge minimum et l'âge maximum à la liste.
+3. Trouvez l'âge médian (un élément du milieu ou deux éléments du milieu divisés par deux).
+4. Trouvez l'âge moyen (somme de tous les éléments divisée par leur nombre).
+4. Trouver l'intervalle des âges (max moins min)
 5. Comparez les valeurs de (min - moyenne) et (max - moyenne) en utilisant la méthode abs().
 </pre></div>
 </div>

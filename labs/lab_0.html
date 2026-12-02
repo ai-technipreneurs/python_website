@@ -44,7 +44,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=fbae15df" />
   
   <!-- So that users can add custom icons -->
@@ -64,7 +64,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -636,7 +636,28 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="lab-0-taking-control-of-a-jupyter-notebook">
+  <!-- pyproscidas-archive-banner-v1 -->
+<div style="
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 0 0 18px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  color: #78350f;
+  line-height: 1.5;
+">
+<div style="font-weight:600; font-size:0.95em; margin-bottom:4px;">
+&#9888;&#65039; Archived site — no longer maintained (2026-12-02)
+</div>
+<div style="font-size:0.9em;">
+The course has moved to a new home:
+<a href="https://airina-labs.github.io/python-for-science/" style="color:#9a3412; font-weight:600; text-decoration:underline;">https://airina-labs.github.io/python-for-science/</a>.
+This page remains online so existing links keep working, but new content and fixes land on the new site.
+</div>
+</div>
+<section class="tex2jax_ignore mathjax_ignore" id="lab-0-taking-control-of-a-jupyter-notebook">
 <h1>Lab 0 — Taking Control of a Jupyter Notebook<a class="headerlink" href="#lab-0-taking-control-of-a-jupyter-notebook" title="Link to this heading">#</a></h1>
 <p><left> <b> <span style="color:red;">
 This notebook is designed to introduce you to the basics of Jupyter Notebooks. You should proceed through it line by line and step by step, experimenting with each code cell as you go. Follow the instructions to understand how to create, edit, and run cells, and learn how to use Markdown for formatting. By actively engaging with the examples and modifying the code, you will gain a solid foundation in using Jupyter Notebooks for interactive computing and documentation.
@@ -706,7 +727,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>To start, select the next cell and press <span class='label label-default'>Shift</span> + <span class='label label-default'>Enter</span> to run that cell and select the next cell</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;You just ran the cell and selected the next cell&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"You just ran the cell and selected the next cell"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -719,7 +740,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>With the next cell selected, press <span class='label label-default'>Ctrl</span> + <span class='label label-default'>Enter</span> to run the cell and keep the same cell selected</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;You just ran the cell and the focus stayed in that cell&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"You just ran the cell and the focus stayed in that cell"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -732,7 +753,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>With the next cell selected, press <span class='label label-default'>Alt</span> + <span class='label label-default'>Enter</span> to run the cell and insert a new cell below</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;You just ran the cell and inserted a new cell below it&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"You just ran the cell and inserted a new cell below it"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -751,7 +772,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>Copy the next cell with <span class='label label-default'>C</span> and then paste it with <span class='label label-default'>V</span></p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;copy me&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"copy me"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -764,7 +785,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>Delete the cell below by selecting it and press <span class='label label-default'>D</span> <span class='label label-default'>D</span> (i.e., hit the <span class='label label-default'>D</span> button twice)</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;delete me&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"delete me"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -779,7 +800,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>First select the cells to merge by pressing  <span class='label label-default'>Shift</span> + <span class='label label-default'>⬆</span> or <span class='label label-default'>⬇</span></p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;click me and then merge me with the next cell&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"click me and then merge me with the next cell"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -791,7 +812,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;merge me with the cell above&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"merge me with the cell above"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -809,7 +830,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="err">```</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;I should be in Markdown mode. Type `M` to change me to markdown. Then type `shift` + `enter` to see the proper markup&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"I should be in Markdown mode. Type `M` to change me to markdown. Then type `shift` + `enter` to see the proper markup"</span><span class="p">)</span>
 <span class="err">```</span>
 </pre></div>
 </div>
@@ -828,11 +849,11 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <p>Select the entire text in the next cell and press <span class='label label-default'>Ctrl</span> + <span class='label label-default'>/</span> to toggle comment lines</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;this&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;is&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;a big&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;block of&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;text to comment&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"this"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"is"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"a big"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"block of"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"text to comment"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -857,9 +878,9 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">func1</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;I&#39;m func1. Separate me from func2&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"I'm func1. Separate me from func2"</span><span class="p">)</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">func2</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;I&#39;m &quot;</span><span class="p">)</span>    
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"I'm "</span><span class="p">)</span>    
 </pre></div>
 </div>
 </div>
@@ -869,7 +890,7 @@ This notebook is designed to introduce you to the basics of Jupyter Notebooks. Y
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">Image</span>
-<span class="n">Image</span><span class="p">(</span><span class="s2">&quot;images\logo-python.png&quot;</span><span class="p">)</span> 
+<span class="n">Image</span><span class="p">(</span><span class="s2">"images\logo-python.png"</span><span class="p">)</span> 
 </pre></div>
 </div>
 </div>
@@ -1078,16 +1099,16 @@ This line is only separated by a single newline, so it’s a separate line in th
 <p>Code blocks are part of the Markdown spec, but syntax highlighting isn’t. However, many renderers – like Github’s and Markdown Here – support syntax highlighting. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers).</p>
 <p>Inline <code class="docutils literal notranslate"><span class="pre">code</span></code> has <code class="docutils literal notranslate"><span class="pre">back-ticks</span> <span class="pre">around</span></code> it.</p>
 <p>Blocks of code are either fenced by lines with three back-ticks ```, or are indented with four spaces. I recommend only using the fenced code blocks – they’re easier and only they support syntax highlighting.</p>
-<div class="highlight-javascript notranslate"><div class="highlight"><pre><span></span><span class="kd">var</span><span class="w"> </span><span class="nx">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;JavaScript syntax highlighting&quot;</span><span class="p">;</span>
+<div class="highlight-javascript notranslate"><div class="highlight"><pre><span></span><span class="kd">var</span><span class="w"> </span><span class="nx">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"JavaScript syntax highlighting"</span><span class="p">;</span>
 <span class="nx">alert</span><span class="p">(</span><span class="nx">s</span><span class="p">);</span>
 </pre></div>
 </div>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s2">&quot;Python syntax highlighting&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s2">"Python syntax highlighting"</span>
 <span class="nb">print</span> <span class="n">s</span>
 </pre></div>
 </div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">No</span> <span class="n">language</span> <span class="n">indicated</span><span class="p">,</span> <span class="n">so</span> <span class="n">no</span> <span class="n">syntax</span> <span class="n">highlighting</span><span class="o">.</span> 
-<span class="n">But</span> <span class="n">let</span><span class="s1">&#39;s throw in a &lt;b&gt;tag&lt;/b&gt;.</span>
+<span class="n">But</span> <span class="n">let</span><span class="s1">'s throw in a &lt;b&gt;tag&lt;/b&gt;.</span>
 </pre></div>
 </div>
 </section>
@@ -1321,13 +1342,13 @@ is given by:
 $<span class="math notranslate nohighlight">\( \lim_{x \to a} f(x) \)</span>$</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;</span><span class="n">img</span> <span class="n">src</span><span class="o">=</span><span class="s2">&quot;https://latex.codecogs.com/svg.latex?\Large&amp;space;x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">&quot;</span> <span class="n">title</span><span class="o">=</span><span class="s2">&quot;\Large x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">&quot;</span> <span class="o">/&gt;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">&lt;</span><span class="n">img</span> <span class="n">src</span><span class="o">=</span><span class="s2">"https://latex.codecogs.com/svg.latex?\Large&amp;space;x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">"</span> <span class="n">title</span><span class="o">=</span><span class="s2">"\Large x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">"</span> <span class="o">/&gt;</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span>  <span class="n">Cell</span> <span class="n">In</span> <span class="p">[</span><span class="mi">4</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-    <span class="o">&lt;</span><span class="n">img</span> <span class="n">src</span><span class="o">=</span><span class="s2">&quot;https://latex.codecogs.com/svg.latex?\Large&amp;space;x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">&quot;</span> <span class="n">title</span><span class="o">=</span><span class="s2">&quot;\Large x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">&quot;</span> <span class="o">/&gt;</span>
+    <span class="o">&lt;</span><span class="n">img</span> <span class="n">src</span><span class="o">=</span><span class="s2">"https://latex.codecogs.com/svg.latex?\Large&amp;space;x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">"</span> <span class="n">title</span><span class="o">=</span><span class="s2">"\Large x=</span><span class="se">\f</span><span class="s2">rac{-b\pm\sqrt{b^2-4ac}}</span><span class="si">{2a}</span><span class="s2">"</span> <span class="o">/&gt;</span>
     <span class="o">^</span>
 <span class="ne">SyntaxError</span>: invalid syntax
 </pre></div>
@@ -1342,8 +1363,8 @@ $<span class="math notranslate nohighlight">\( \lim_{x \to a} f(x) \)</span>$</p
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `(&#39;
-/bin/bash: -c: line 1: `[\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}](https://latex.codecogs.com/svg.latex?\Large&amp;space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `('
+/bin/bash: -c: line 1: `[\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}](https://latex.codecogs.com/svg.latex?\Large&amp;space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a})'
 </pre></div>
 </div>
 </div>
@@ -1356,8 +1377,8 @@ $<span class="math notranslate nohighlight">\( \lim_{x \to a} f(x) \)</span>$</p
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `(&#39;
-/bin/bash: -c: line 1: `[\Large x=a_0+\frac{1}{a_1+\frac{1}{a_2+\frac{1}{a_3+a_4}}}](https://latex.codecogs.com/svg.latex?\Large&amp;space;x=a_0+\frac{1}{a_1+\frac{1}{a_2+\frac{1}{a_3+a_4}}})&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `('
+/bin/bash: -c: line 1: `[\Large x=a_0+\frac{1}{a_1+\frac{1}{a_2+\frac{1}{a_3+a_4}}}](https://latex.codecogs.com/svg.latex?\Large&amp;space;x=a_0+\frac{1}{a_1+\frac{1}{a_2+\frac{1}{a_3+a_4}}})'
 </pre></div>
 </div>
 </div>
@@ -1370,8 +1391,8 @@ $<span class="math notranslate nohighlight">\( \lim_{x \to a} f(x) \)</span>$</p
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `(&#39;
-/bin/bash: -c: line 1: `[\Large \forall x \in X, \quad \exists y \leq \epsilon](https://latex.codecogs.com/svg.latex?\Large&amp;space;\forall{x}\in{X},\quad\exists{y}\leq\epsilon)&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/bin/bash: -c: line 1: syntax error near unexpected token `('
+/bin/bash: -c: line 1: `[\Large \forall x \in X, \quad \exists y \leq \epsilon](https://latex.codecogs.com/svg.latex?\Large&amp;space;\forall{x}\in{X},\quad\exists{y}\leq\epsilon)'
 </pre></div>
 </div>
 </div>
